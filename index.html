@@ -45,7 +45,7 @@
       "description": "A free, local Windows app with its own Auction House scanner. It scans the whole market and its price levels, and shows BUY, SELL-HOLD and WATCH signals, true crafting profit, vendor flips, AH arbitrage, a shopping list and deal alerts for the World of Warcraft Auction House.",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "Windows 10, Windows 11",
-      "softwareVersion": "1.5.4",
+      "softwareVersion": "1.5.6",
       "url": "https://wowahwatcher.com/",
       "downloadUrl": "https://github.com/nanidev/wowahwatcher/releases/latest",
       "image": "https://wowahwatcher.com/assets/site/og-image.jpg",
@@ -106,7 +106,7 @@
         { "@type": "Question", "name": "Does it run on Mac or Linux?", "acceptedAnswer": { "@type": "Answer", "text": "Not at the moment. WoW AH Watcher is a Windows 10 and Windows 11 (64-bit) app." } },
         { "@type": "Question", "name": "Windows says \"Windows protected your PC\". Is that normal?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The first builds are not code-signed yet, so Windows SmartScreen may warn you. Click More info, then Run anyway. Every download ships with a .sha256 file so you can verify it is untouched." } },
         { "@type": "Question", "name": "Why is a cheap-looking item not marked BUY?", "acceptedAnswer": { "@type": "Answer", "text": "A BUY needs a price well below what the item usually sells for, a profit after the 5% Auction House cut, enough history and enough supply. Items that are Thin, Old price, Volatile or Falling are never marked BUY, even when they look cheap. The item page gives the reason." } },
-        { "@type": "Question", "name": "Can the AI make up numbers?", "acceptedAnswer": { "@type": "Answer", "text": "Every figure in an AI summary is compared with the data the app calculated. If a price or item does not match, the summary is discarded, the verified briefing is shown, and the page explains what did not match." } },
+        { "@type": "Question", "name": "Can the AI make up numbers?", "acceptedAnswer": { "@type": "Answer", "text": "Every figure in an AI summary is compared with the data the app calculated. What the AI wrote is always shown; if a price or item does not match, the page lists it as a warning so you can check it yourself." } },
         { "@type": "Question", "name": "How up to date are the prices?", "acceptedAnswer": { "@type": "Answer", "text": "The app reads the time of the last full scan of your market, so it labels the data as fresh (under an hour), aging, stale or very old and never presents old prices as a deal. Scan in game and the app updates within seconds." } }
       ]
     }
@@ -529,7 +529,7 @@
         <details class="reveal"><summary>Does it run on Mac or Linux?</summary><div class="ans">Not at the moment. WoW AH Watcher is a Windows 10 and Windows 11 (64-bit) app.</div></details>
         <details class="reveal"><summary>Windows says &ldquo;Windows protected your PC&rdquo;. Is that normal?</summary><div class="ans">Yes. The first builds are not code-signed yet, so Windows SmartScreen may warn you. Click <b>More info</b>, then <b>Run anyway</b>. Every download ships with a <code>.sha256</code> file so you can verify it is untouched.</div></details>
         <details class="reveal"><summary>Why is a cheap-looking item not marked BUY?</summary><div class="ans">A BUY needs a price well below what the item usually sells for, a profit after the 5% Auction House cut, enough history and enough supply. Items that are Thin, Stale, Volatile or Falling are never marked BUY, even when they look cheap. The item page gives the reason.</div></details>
-        <details class="reveal"><summary>Can the AI make up numbers?</summary><div class="ans">Every figure in an AI summary is compared with the data the app calculated. If a price or item does not match, the summary is discarded, the verified briefing is shown, and the page explains what did not match.</div></details>
+        <details class="reveal"><summary>Can the AI make up numbers?</summary><div class="ans">Every figure in an AI summary is compared with the data the app calculated. What the AI wrote is always shown; if a price or item does not match, the page lists it as a warning so you can check it yourself.</div></details>
         <details class="reveal"><summary>How up to date are the prices?</summary><div class="ans">The app only knows your last scan, so it labels data as fresh, aging, stale or very old and never presents stale prices as a deal. Scan in game and the app updates within seconds.</div></details>
       </div>
     </div>
