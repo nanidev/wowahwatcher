@@ -32,7 +32,7 @@ It runs quietly on your own PC, opens in your browser, and stays out of the game
 ## What it does for you
 
 ### Scans the Auction House for you
-A small helper addon adds a **Scan** button to the Auction House window. Press it and the whole market is gathered, with the progress shown on the button. Leave automatic scanning on and it scans every time you open the Auction House (right-click the button to turn that off or on). Each market keeps its own short history, and the addon reminds you in chat when your last scan has become old. No other addon is needed.
+A small helper addon adds a **Scan** button to the Auction House window. Press it and the whole market is gathered, with the progress shown on the button. Leave automatic scanning on and it scans when you open the Auction House, at most once every five minutes (right-click the button to turn that off or on). Each market keeps its own short history, and the addon reminds you in chat when your last scan has become old. No other addon is needed.
 
 ### Looks at the price levels, not just the cheapest price
 The cheapest listing hides how fast the price climbs. The **Depth scan** button looks at the price levels behind it, so you see what buying 5, 20 or 100 really costs.
