@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>WoW AH Watcher | WoW Auction House Scanner, Market Signals &amp; Crafting Profit</title>
-<meta name="description" content="Free Windows app with its own Auction House scanner. Scans the whole market and its price levels, then shows BUY signals, true crafting profit, shopping lists and deal alerts for WoW. 100% local, no accounts.">
-<meta name="keywords" content="WoW auction house tool, WoW auction house scanner, World of Warcraft gold making, WoW crafting profit calculator, WoW market signals, AH flipping tool, WoW deal alerts">
+<title>WoW AH Watcher | WoW Auction House Scanner, Price History &amp; Crafting Profit</title>
+<meta name="description" content="Free WoW Auction House tool: live prices and 30-day price history for EU, US, KR and TW, BUY signals, true crafting profit, shopping lists and deal alerts. No accounts.">
+<meta name="keywords" content="WoW auction house tool, WoW auction house scanner, WoW auction house price history, World of Warcraft gold making, WoW crafting profit calculator, WoW market signals, AH flipping tool, WoW deal alerts">
 <meta name="author" content="nanidev">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="theme-color" content="#07090d">
@@ -15,7 +15,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="WoW AH Watcher">
 <meta property="og:title" content="WoW AH Watcher: know what to buy, craft and sell before the Auction House does">
-<meta property="og:description" content="Scan the Auction House, see what buying really costs, and get BUY signals, true crafting profit, shopping lists and deal alerts. Free, 100% local, no accounts.">
+<meta property="og:description" content="See current prices and 30 days of price history without scanning, find out what buying really costs, and get BUY signals, true crafting profit, shopping lists and deal alerts. Free, no accounts.">
 <meta property="og:url" content="https://wowahwatcher.com/">
 <meta property="og:image" content="https://wowahwatcher.com/assets/site/og-image.jpg?v=9">
 <meta property="og:image:width" content="1200">
@@ -23,7 +23,7 @@
 <meta property="og:image:alt" content="WoW AH Watcher dashboard showing BUY signals, crafting profit and a written market briefing">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="WoW AH Watcher: Auction House scanner, market signals and crafting profit">
-<meta name="twitter:description" content="Free, 100% local Windows app that tells you what to buy, craft and sell in the World of Warcraft Auction House.">
+<meta name="twitter:description" content="Free Windows app that tells you what to buy, craft and sell in the World of Warcraft Auction House. Your data stays on your PC.">
 <meta name="twitter:image" content="https://wowahwatcher.com/assets/site/og-image.jpg?v=9">
 
 <link rel="icon" href="favicon.ico" sizes="any">
@@ -42,7 +42,7 @@
       "@id": "https://wowahwatcher.com/#app",
       "name": "WoW AH Watcher",
       "alternateName": "WoWAHWatcher",
-      "description": "A free, local Windows app with its own Auction House scanner. It scans the whole market and its price levels, and shows BUY, SELL-HOLD and WATCH signals, true crafting profit, vendor flips, AH arbitrage, a shopping list and deal alerts for the World of Warcraft Auction House.",
+      "description": "A free Windows app with its own Auction House scanner and a free market feed with current prices and 30 days of price history. It shows BUY, SELL-HOLD and WATCH signals, true crafting profit, vendor flips, AH arbitrage, a shopping list and deal alerts for the World of Warcraft Auction House.",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "Windows 10, Windows 11",
       "softwareVersion": "1.6.1",
@@ -67,6 +67,7 @@
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free for personal, non-commercial use" },
       "author": { "@type": "Person", "name": "nanidev", "url": "https://github.com/nanidev" },
       "featureList": [
+        "Free market feed: current prices and up to 30 days of hourly price history for Europe, the Americas, Korea and Taiwan, with no scan needed",
         "Its own Auction House scanner: a Scan button, automatic scanning and price levels for the whole market",
         "BUY, SELL-HOLD and WATCH signals from your own market history",
         "Price levels show what buying 5, 20 or 100 really costs, on the item page, the shopping list and AH arbitrage",
@@ -79,7 +80,7 @@
         "Optional local AI briefing through Ollama, in four writing styles, with live progress and a Stop button",
         "Every game version, with a market switcher and separate history per market",
         "Optional supporter extras: trade advisor, profit ledger, best days, signal scorecard, and remote dashboard",
-        "100% local, no accounts, no telemetry"
+        "Your data stays on your PC, no accounts, no telemetry"
       ]
     },
     {
@@ -93,11 +94,13 @@
       "@type": "FAQPage",
       "mainEntity": [
         { "@type": "Question", "name": "Is WoW AH Watcher free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. It is free for personal, non-commercial use. If it saves you gold you can optionally support its development on Ko-fi, and the app works exactly the same either way." } },
+        { "@type": "Question", "name": "What is the free market feed?", "acceptedAnswer": { "@type": "Answer", "text": "The free market feed gives the app current Auction House prices and up to 30 days of hourly price history for Europe, the Americas, Korea and Taiwan, so signals and charts work before you have scanned anything. Pick any market of your game version on the Game version and market page. Your own scan takes over whenever it is newer, and you can switch the feed off in Settings." } },
+        { "@type": "Question", "name": "Which regions and game versions does the free feed cover?", "acceptedAnswer": { "@type": "Answer", "text": "European, American, Korean and Taiwanese markets. You can pick any market of the game version you are using, and WoW: Forever is shown per faction plus Blackwater. Classic Era, Burning Crusade Classic Anniversary, Hardcore, Season of Discovery and mainland China are not covered, so those keep using your own scans." } },
         { "@type": "Question", "name": "Do I need Auctionator?", "acceptedAnswer": { "@type": "Answer", "text": "No. WoW AH Watcher has its own scanner, and the guided setup installs the two small helper addons for you. If you already have prices saved by Auctionator, you can bring them in once from the Game version and market page." } },
         { "@type": "Question", "name": "How does scanning work?", "acceptedAnswer": { "@type": "Answer", "text": "The helper addon adds a Scan button to the Auction House window. Press it to gather the whole market, or leave automatic scanning on and it scans when you open the Auction House, at most once every five minutes (right-click the button to turn that off or on). The Scan button is built for the modern Auction House window (WoW: Forever and Retail). On the older Classic versions you can import prices saved by Auctionator." } },
         { "@type": "Question", "name": "What is the Depth scan?", "acceptedAnswer": { "@type": "Answer", "text": "The cheapest listing hides how fast the price climbs. The Depth scan button looks at the price levels behind it. After a market scan it carries on by itself at the level you chose (right-click the button for Off, Low, Medium or High); automatic depth runs wait five minutes between new starts. Left-click it for a full depth scan of the whole market: it warns you first, shows progress and time left, and can be stopped and continued later. Shift-click starts the scan of your chosen level right away, and Ctrl-click starts the full scan over from the beginning." } },
         { "@type": "Question", "name": "Where are price levels used?", "acceptedAnswer": { "@type": "Answer", "text": "On the item page, which shows what buying 1, 5, 20 or 100 costs. In the shopping list, which prices the materials for the whole list together. And on AH arbitrage, which shows the average price of a small batch when it is higher than the cheapest listing. Price levels that are old or do not agree with the scan are left out, and the item page says so." } },
-        { "@type": "Question", "name": "Does it send my data anywhere?", "acceptedAnswer": { "@type": "Answer", "text": "No. Everything is calculated locally on your PC. There are no accounts, no telemetry and no third-party scripts. The app only talks to your own local Ollama, to a Discord webhook if you add one, and to GitHub to ask for the newest release number (you can turn that off in Settings). If you choose to sign in as a supporter, it also contacts the project's supporter sign-in, only to confirm that you are a supporter. Nothing about you or your data is sent." } },
+        { "@type": "Question", "name": "Does it send my data anywhere?", "acceptedAnswer": { "@type": "Answer", "text": "No. Your market history, characters and recipes stay on your PC, and there are no accounts, no telemetry and no third-party scripts. The app only talks to your own local Ollama, to a Discord webhook if you add one, to GitHub to ask for the newest release number, and to the free market feed to download public market prices (you can turn both of those off in Settings). If you choose to sign in as a supporter, it also contacts the project's supporter sign-in, only to confirm that you are a supporter. Nothing about you or your data is sent." } },
         { "@type": "Question", "name": "Does it modify or automate World of Warcraft?", "acceptedAnswer": { "@type": "Answer", "text": "No. The app never touches the game. The helper addons ask the Auction House for prices the way you would by searching, and only when you press a button or open the Auction House. The app reads the files they save after you log out or type /reload. Nothing is bought, sold or posted for you." } },
         { "@type": "Question", "name": "Do I need Ollama or an AI model?", "acceptedAnswer": { "@type": "Answer", "text": "No. Ollama is optional. Without it you still get a clear written briefing built from fixed rules. With Ollama installed, a local AI can rewrite the briefing as a flowing summary on your own machine." } },
         { "@type": "Question", "name": "How is crafting profit calculated?", "acceptedAnswer": { "@type": "Answer", "text": "Each material is priced at the cheaper of its Auction House price and its vendor price, but a vendor price only counts when the vendor has unlimited stock. Reputation discounts are already in the vendor price. The 5% Auction House cut is taken off the sale price, and you see the net profit and margin. Materials you can only get from a vendor are labelled, and crafts your characters cannot make are flagged. If a price is missing, the craft shows price unknown instead of inventing a total." } },
@@ -107,7 +110,7 @@
         { "@type": "Question", "name": "Windows says \"Windows protected your PC\". Is that normal?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The first builds are not code-signed yet, so Windows SmartScreen may warn you. Click More info, then Run anyway. Every download ships with a .sha256 file so you can verify it is untouched." } },
         { "@type": "Question", "name": "Why is a cheap-looking item not marked BUY?", "acceptedAnswer": { "@type": "Answer", "text": "A BUY needs a price well below what the item usually sells for, a profit after the 5% Auction House cut, enough history and enough supply. Items that are Thin, Old price, Volatile or Falling are never marked BUY, even when they look cheap. The item page gives the reason." } },
         { "@type": "Question", "name": "Can the AI make up numbers?", "acceptedAnswer": { "@type": "Answer", "text": "Every figure in an AI summary is compared with the data the app calculated. What the AI wrote is always shown; if a price or item does not match, the page lists it as a warning so you can check it yourself." } },
-        { "@type": "Question", "name": "How up to date are the prices?", "acceptedAnswer": { "@type": "Answer", "text": "The app reads the time of the last full scan of your market, so it labels the data as fresh (under an hour), aging, stale or very old and never presents old prices as a deal. Scan in game and the app updates within seconds." } }
+        { "@type": "Question", "name": "How up to date are the prices?", "acceptedAnswer": { "@type": "Answer", "text": "The top bar shows when your own addon scan and the online feed were last updated, and the app uses whichever is newer. Data is labelled fresh, aging, stale or very old, and old prices are never presented as a deal. The feed is refreshed about every hour, and when you scan in game the app updates within seconds." } }
       ]
     }
   ]
@@ -144,7 +147,7 @@
     <div class="wrap">
       <div class="reveal in"><span class="pill"><b>FREE</b> Windows app for World of Warcraft</span></div>
       <h1 id="hero-title" class="reveal in" style="--d:.08s">Know what to buy, craft and sell. <span class="grad">Before the Auction House does.</span></h1>
-      <p class="lead reveal in" style="--d:.16s">WoW AH Watcher scans the Auction House for you and turns the prices into plain-language decisions: real bargains, true crafting profit, vendor flips, deals between Auction Houses and a shopping list that does the maths. Quietly, on your own PC.</p>
+      <p class="lead reveal in" style="--d:.16s">WoW AH Watcher turns Auction House prices into plain-language decisions: real bargains, true crafting profit, vendor flips, deals between Auction Houses and a shopping list that does the maths. Start straight away with the free market feed, or scan the Auction House yourself. Quietly, on your own PC.</p>
       <div class="cta-row reveal in" style="--d:.24s">
         <a class="btn btn-gold btn-lg" data-dl="setup" href="https://github.com/nanidev/wowahwatcher/releases/latest">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
@@ -155,7 +158,7 @@
       <p class="dl-alt reveal in" style="--d:.28s">Prefer no installer? <a data-dl="zip" href="https://github.com/nanidev/wowahwatcher/releases/latest">Download the .zip instead</a></p>
       <div class="trust reveal in" style="--d:.32s">
         <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free for personal use</span>
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>100% local</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Your data stays on your PC</span>
         <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>No accounts, no telemetry</span>
         <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Windows 10 &amp; 11</span>
       </div>
@@ -166,13 +169,13 @@
         <div class="float f3" aria-hidden="true"><span class="ic">NEW</span><span>New deal spotted<small>Announced once, never nagged</small></span></div>
         <div class="device" id="device">
           <div class="bar" aria-hidden="true"><i></i><i></i><i></i><em>localhost:5186</em></div>
-          <img src="assets/site/dashboard-1600.webp" srcset="assets/site/dashboard-800.webp 800w, assets/site/dashboard-1600.webp 1600w" sizes="(max-width: 1100px) 100vw, 1060px" width="1600" height="1000" fetchpriority="high" alt="The WoW AH Watcher dashboard with BUY signals, your best craft and a written briefing of the latest Auction House scan">
+          <img src="assets/site/dashboard-1600.webp" srcset="assets/site/dashboard-800.webp 800w, assets/site/dashboard-1600.webp 1600w" sizes="(max-width: 1100px) 100vw, 1060px" width="1600" height="1000" fetchpriority="high" alt="The WoW AH Watcher dashboard with BUY signals, your best craft and a written briefing of the latest market data">
           <div class="glare" aria-hidden="true"></div>
         </div>
       </div>
 
       <div class="stats reveal">
-        <div class="stat"><b data-count="100" data-suffix="%">100%</b><span>runs on your own PC</span></div>
+        <div class="stat"><b data-count="100" data-suffix="%">100%</b><span>of your data stays on your PC</span></div>
         <div class="stat"><b data-count="3">3</b><span>clear signals per item</span></div>
         <div class="stat"><b data-count="5" data-suffix="%">5%</b><span>Auction House cut counted</span></div>
         <div class="stat"><b>0</b><span>accounts, trackers or uploads</span></div>
@@ -189,7 +192,7 @@
         <p class="lead">Three steps, and the second one happens by itself.</p>
       </div>
       <div class="steps">
-        <article class="step reveal" style="--d:0s"><div class="n">1</div><h3>Scan in game</h3><p>Open the Auction House and press Scan, or let it scan by itself when you open the window, at most once every five minutes. Open your profession windows once, then log out or type <code>/reload</code> so the game saves its data.</p></article>
+        <article class="step reveal" style="--d:0s"><div class="n">1</div><h3>Scan in game</h3><p>Open the Auction House and press Scan, or let it scan by itself when you open the window, at most once every five minutes. Open your profession windows once, then log out or type <code>/reload</code> so the game saves its data. No time to scan? The free market feed shows current prices and history straight away.</p></article>
         <article class="step reveal" style="--d:.12s"><div class="n">2</div><h3>The app notices</h3><p>WoW AH Watcher reads those saved files within seconds, compares today's price with what each item really sells for, checks the price levels behind it and prices every craft.</p></article>
         <article class="step reveal" style="--d:.24s"><div class="n">3</div><h3>You decide</h3><p>See what to buy, what to craft and what to leave alone, in plain language, with an honest label whenever the information is old.</p></article>
       </div>
@@ -214,7 +217,7 @@
           <button class="tab" role="tab" id="t4" aria-controls="viewer" aria-selected="false" tabindex="-1"><strong>Shopping list</strong><p>One combined list of everything to buy, priced for the whole list together, and where crafting a part beats buying it.</p></button>
           <button class="tab" role="tab" id="t5" aria-controls="viewer" aria-selected="false" tabindex="-1"><strong>Alerts</strong><p>Each new deal announced once, with the price to stay under. Optional Discord webhook for your phone.</p></button>
           <button class="tab" role="tab" id="t6" aria-controls="viewer" aria-selected="false" tabindex="-1"><strong>Item page</strong><p>The price history chart, what buying 1, 5, 20 or 100 would really cost, the fair price and the plain-language reason behind every signal.</p></button>
-          <button class="tab" role="tab" id="t7" aria-controls="viewer" aria-selected="false" tabindex="-1"><strong>Briefing</strong><p>A short readable summary of the latest scan. Pick a writing style and add your own notes to steer the optional local AI.</p></button>
+          <button class="tab" role="tab" id="t7" aria-controls="viewer" aria-selected="false" tabindex="-1"><strong>Briefing</strong><p>A short readable summary of the latest market data. Pick a writing style and add your own notes to steer the optional local AI.</p></button>
           <button class="tab" role="tab" id="t8" aria-controls="viewer" aria-selected="false" tabindex="-1"><strong>My items</strong><p>Everything your characters carry, keep in the bank and have listed, valued at market prices and tagged with the same signals.</p></button>
           <button class="tab" role="tab" id="t9" aria-controls="viewer" aria-selected="false" tabindex="-1"><strong>Streamer mode</strong><p>One click blurs names, folders and gold, and you choose whether your items stay visible, so you can stream or share a screenshot safely.</p></button>
         </div>
@@ -287,7 +290,7 @@
         <article class="card span2 reveal" style="--d:.1s">
           <span class="tag">Honesty</span>
           <h3>Old levels never pass as fresh</h3>
-          <p>Price levels that are old or do not agree with the scan are left out, and the item page says so. The top bar shows how many items the last scan found, how many have usable price levels and how recent the newest are.</p>
+          <p>Price levels that are old or do not agree with the scan are left out, and the item page says so. The top bar shows how many items the latest market data covers, how many have usable price levels and how recent the newest are.</p>
         </article>
 
         <article class="card span2 reveal" style="--d:.2s">
@@ -312,7 +315,7 @@
         <article class="card span4 reveal">
           <span class="tag">Signals</span>
           <h3>Finds the real bargains</h3>
-          <p>Every scanned item gets one signal, based only on your own history. A BUY needs a price well below what the item usually sells for, a profit after the Auction House cut, enough history and enough supply. Thin, Old price, Volatile and Falling items are never shown as BUY, so one-listing flukes and still-falling prices never pass as deals.</p>
+          <p>Every item gets one signal, based on the price history of your market from your scans and the free feed. A BUY needs a price well below what the item usually sells for, a profit after the Auction House cut, enough history and enough supply. Thin, Old price, Volatile and Falling items are never shown as BUY, so one-listing flukes and still-falling prices never pass as deals.</p>
           <div class="demo chips">
             <div class="sig buy" style="--i:0"><b>BUY</b><span>Well below the fair price, and still a profit after the Auction House cut.</span></div>
             <div class="sig hold" style="--i:1"><b>SELL-HOLD</b><span>Already near or above the fair price. Hold stock instead of buying more.</span></div>
@@ -360,7 +363,7 @@
         <article class="card span2 reveal" style="--d:.2s">
           <span class="tag">Honesty</span>
           <h3>Honest about old data</h3>
-          <p>The age comes from the time of the scan itself, not from when a file was saved. Fresh, aging, stale and very old are labelled, and old prices never pose as a deal.</p>
+          <p>The age comes from the time the prices were taken, from your scan or from the free feed, not from when a file was saved. The top bar shows both clocks. Fresh, aging, stale and very old are labelled, and old prices never pose as a deal.</p>
           <div class="demo fresh" aria-hidden="true">
             <div class="bars"><i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i></div>
             <div class="lab"><span>Fresh</span><span>Aging</span><span>Stale</span><span>Very old</span></div>
@@ -392,6 +395,17 @@
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Saved views</b> for your favourite filters</span></li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>CSV export</b> of the whole market table</span></li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Tray icon</b> to open, restart or quit</span></li>
+          </ul>
+        </article>
+
+        <article class="card span6 reveal">
+          <span class="tag">Market feed</span>
+          <h3>Prices and history without a scan</h3>
+          <p>Start with data on day one. The free market feed brings current prices and up to 30 days of hourly price history for Europe, the Americas, Korea and Taiwan, so signals and charts work before your first scan. Pick any market of your game version, even one you have never scanned. Your own scan takes over as soon as it is newer, and the feed fills in the history of the items you own or watch.</p>
+          <ul class="mini">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Never mixed up</b>: every region and market keeps its own history</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Two clocks</b>: the top bar shows the age of your scan and of the feed, and marks the one in use</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Optional</b>: switch it off in Settings to use your own scans only</span></li>
           </ul>
         </article>
 
@@ -472,11 +486,11 @@
           <div class="lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10" rx="3"/><path d="M8 10.5V8a4 4 0 118 0v2.5"/><path d="M12 14.5v2.5"/></svg></div>
           <span class="eyebrow">Privacy first</span>
           <h2 class="h2" id="priv-title">Your data never leaves your PC.</h2>
-          <p class="lead">Everything is calculated locally. Your market history, your characters and your recipes belong to you, and nobody else ever sees them.</p>
+          <p class="lead">Your market history, your characters and your recipes stay on your PC, and nobody else ever sees them.</p>
         </div>
         <div class="grid3">
           <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><b>No accounts, no telemetry</b><span>No sign-up, no analytics and no third-party scripts.</span></div></div>
-          <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><b>No data leaves your PC</b><span>The only traffic is your own local Ollama, a Discord webhook you add, an update check you can switch off, and the optional supporter sign-in.</span></div></div>
+          <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><b>Your data stays put</b><span>The app downloads public market prices and the newest release number (both can be switched off), and otherwise talks only to your own local Ollama, a Discord webhook you add and the optional supporter sign-in.</span></div></div>
           <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><b>Stream-safe by default</b><span>Your WoW account name is hidden in the sidebar, so screenshots do not leak it.</span></div></div>
           <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><b>Never touches the game</b><span>The app only reads files your addons saved. Nothing is bought, sold or posted for you.</span></div></div>
         </div>
@@ -516,11 +530,13 @@
       </div>
       <div class="faq">
         <details class="reveal"><summary>Is WoW AH Watcher free?</summary><div class="ans">Yes. It is free for personal, non-commercial use. If it saves you gold you can optionally support its development on Ko-fi, and the app works exactly the same either way.</div></details>
+                <details class="reveal"><summary>What is the free market feed?</summary><div class="ans">The free market feed gives the app current Auction House prices and up to 30 days of hourly price history for Europe, the Americas, Korea and Taiwan, so signals and charts work before you have scanned anything. Pick any market of your game version on the Game version and market page. Your own scan takes over whenever it is newer, and you can switch the feed off in Settings.</div></details>
+                <details class="reveal"><summary>Which regions and game versions does the free feed cover?</summary><div class="ans">European, American, Korean and Taiwanese markets. You can pick any market of the game version you are using, and WoW: Forever is shown per faction plus Blackwater. Classic Era, Burning Crusade Classic Anniversary, Hardcore, Season of Discovery and mainland China are not covered, so those keep using your own scans.</div></details>
         <details class="reveal"><summary>Do I need Auctionator?</summary><div class="ans">No. WoW AH Watcher has its own scanner, and the guided setup installs the two small helper addons for you. If you already have prices saved by Auctionator, you can bring them in once from the Game version and market page.</div></details>
         <details class="reveal"><summary>How does scanning work?</summary><div class="ans">The helper addon adds a Scan button to the Auction House window. Press it to gather the whole market, or leave automatic scanning on and it scans when you open the Auction House, at most once every five minutes (right-click the button to turn that off or on). The Scan button is built for the modern Auction House window (WoW: Forever and Retail). On the older Classic versions you can import prices saved by Auctionator.</div></details>
         <details class="reveal"><summary>What is the Depth scan?</summary><div class="ans">The cheapest listing hides how fast the price climbs. The Depth scan button looks at the price levels behind it. After a market scan it carries on by itself at the level you chose (right-click the button for Off, Low, Medium or High); automatic depth runs wait five minutes between new starts. Left-click it for a full depth scan of the whole market: it warns you first, shows progress and time left, and can be stopped and continued later. Shift-click starts the scan of your chosen level right away, and Ctrl-click starts the full scan over from the beginning.</div></details>
         <details class="reveal"><summary>Where are price levels used?</summary><div class="ans">On the item page, which shows what buying 1, 5, 20 or 100 costs. In the shopping list, which prices the materials for the whole list together. And on AH arbitrage, which shows the average price of a small batch when it is higher than the cheapest listing. Price levels that are old or do not agree with the scan are left out, and the item page says so.</div></details>
-        <details class="reveal"><summary>Does it send my data anywhere?</summary><div class="ans">No. Everything is calculated locally on your PC. There are no accounts, no telemetry and no third-party scripts. The app only talks to your own local Ollama, to a Discord webhook if you add one, and to GitHub to ask for the newest release number (you can turn that off in Settings). If you choose to sign in as a supporter, it also contacts the project's supporter sign-in, only to confirm that you are a supporter. Nothing about you or your data is sent.</div></details>
+        <details class="reveal"><summary>Does it send my data anywhere?</summary><div class="ans">No. Your market history, characters and recipes stay on your PC, and there are no accounts, no telemetry and no third-party scripts. The app only talks to your own local Ollama, to a Discord webhook if you add one, to GitHub to ask for the newest release number, and to the free market feed to download public market prices (you can turn both of those off in Settings). If you choose to sign in as a supporter, it also contacts the project's supporter sign-in, only to confirm that you are a supporter. Nothing about you or your data is sent.</div></details>
         <details class="reveal"><summary>Does it modify or automate World of Warcraft?</summary><div class="ans">No. The app never touches the game. The helper addons ask the Auction House for prices the way you would by searching, and only when you press a button or open the Auction House. The app reads the files they save after you log out or type <code>/reload</code>. Nothing is bought, sold or posted for you.</div></details>
         <details class="reveal"><summary>Do I need Ollama or an AI model?</summary><div class="ans">No. Ollama is optional. Without it you still get a clear written briefing built from fixed rules. With Ollama installed, a local AI can rewrite the briefing as a flowing summary on your own machine.</div></details>
         <details class="reveal"><summary>How is crafting profit calculated?</summary><div class="ans">Each material is priced at the cheaper of its Auction House price and its vendor price, but a vendor price only counts when the vendor has unlimited stock. Reputation discounts are already in the vendor price. The 5% Auction House cut is taken off the sale price, and you see the net profit and margin. Materials you can only get from a vendor are labelled, and crafts your characters cannot make are flagged. If a price is missing, the craft shows &ldquo;price unknown&rdquo; instead of inventing a total.</div></details>
@@ -528,9 +544,9 @@
         <details class="reveal"><summary>Which World of Warcraft versions work?</summary><div class="ans">The app looks for the retail, classic and forever game folders. If your install is somewhere unusual, you can choose the WoW folder yourself in Settings.</div></details>
         <details class="reveal"><summary>Does it run on Mac or Linux?</summary><div class="ans">Not at the moment. WoW AH Watcher is a Windows 10 and Windows 11 (64-bit) app.</div></details>
         <details class="reveal"><summary>Windows says &ldquo;Windows protected your PC&rdquo;. Is that normal?</summary><div class="ans">Yes. The first builds are not code-signed yet, so Windows SmartScreen may warn you. Click <b>More info</b>, then <b>Run anyway</b>. Every download ships with a <code>.sha256</code> file so you can verify it is untouched.</div></details>
-        <details class="reveal"><summary>Why is a cheap-looking item not marked BUY?</summary><div class="ans">A BUY needs a price well below what the item usually sells for, a profit after the 5% Auction House cut, enough history and enough supply. Items that are Thin, Stale, Volatile or Falling are never marked BUY, even when they look cheap. The item page gives the reason.</div></details>
+        <details class="reveal"><summary>Why is a cheap-looking item not marked BUY?</summary><div class="ans">A BUY needs a price well below what the item usually sells for, a profit after the 5% Auction House cut, enough history and enough supply. Items that are Thin, Old price, Volatile or Falling are never marked BUY, even when they look cheap. The item page gives the reason.</div></details>
         <details class="reveal"><summary>Can the AI make up numbers?</summary><div class="ans">Every figure in an AI summary is compared with the data the app calculated. What the AI wrote is always shown; if a price or item does not match, the page lists it as a warning so you can check it yourself.</div></details>
-        <details class="reveal"><summary>How up to date are the prices?</summary><div class="ans">The app only knows your last scan, so it labels data as fresh, aging, stale or very old and never presents stale prices as a deal. Scan in game and the app updates within seconds.</div></details>
+        <details class="reveal"><summary>How up to date are the prices?</summary><div class="ans">The top bar shows when your own addon scan and the online feed were last updated, and the app uses whichever is newer. Data is labelled fresh, aging, stale or very old, and old prices are never presented as a deal. The feed is refreshed about every hour, and when you scan in game the app updates within seconds.</div></details>
       </div>
     </div>
   </section>
@@ -574,7 +590,7 @@
         <a href="https://github.com/nanidev/wowahwatcher">GitHub</a>
       </nav>
     </div>
-    <p>WoW AH Watcher is proprietary software, copyright &copy; 2026 nanidev. All rights reserved. Free for personal, non-commercial use. Signals are decision support, not financial advice, and only know your last scan. World of Warcraft is a trademark of Blizzard Entertainment, and Auctionator belongs to its authors. WoW AH Watcher is an independent companion tool and is not affiliated with or endorsed by Blizzard Entertainment or the Auctionator authors.</p>
+    <p>WoW AH Watcher is proprietary software, copyright &copy; 2026 nanidev. All rights reserved. Free for personal, non-commercial use. Signals are decision support, not financial advice, and only know your latest market data. World of Warcraft is a trademark of Blizzard Entertainment, and Auctionator belongs to its authors. WoW AH Watcher is an independent companion tool and is not affiliated with or endorsed by Blizzard Entertainment or the Auctionator authors.</p>
   </div>
 </footer>
 
