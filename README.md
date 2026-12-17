@@ -118,7 +118,7 @@ Each item page charts its price history, lists the notable days and shows **what
 </div>
 
 ### Writes you a briefing
-After each scan or feed update you get a short, readable briefing: what to buy now, why, and what to watch. It is built by fixed rules from your data, so it always works. If you run [Ollama](https://ollama.com) on your PC, a local AI can rewrite it as a flowing summary in the style you choose (**Coach**, **Quick flip**, **Crafter** or **Cautious**), and you can add your own notes ("more players reached this skill since launch, so supply is growing") that the AI weighs against the numbers. You watch the summary being written, with live progress, and can stop it at any time. A burst of scans gives one briefing, not a pile of them. Every figure the AI quotes is checked against your data first; what it wrote is always shown, and anything that does not match — a price or an item that is not in your data — is listed as a warning to check yourself. A small rounding such as "20g" for a price is noted too. The AI runs **on your machine**, so your data stays yours.
+After each scan or feed update you get a short, readable briefing: what to buy now, why, and what to watch. It is built by fixed rules from your data, so it always works. If you run [Ollama](https://ollama.com) or [llama.cpp](https://github.com/ggml-org/llama.cpp) on your PC, a local AI can rewrite it as a flowing summary in the style you choose (**Coach**, **Quick flip**, **Crafter** or **Cautious**), and you can add your own notes ("more players reached this skill since launch, so supply is growing") that the AI weighs against the numbers. You watch the summary being written, with live progress, and can stop it at any time. A burst of scans gives one briefing, not a pile of them. Every figure the AI quotes is checked against your data first; what it wrote is always shown, and anything that does not match — a price or an item that is not in your data — is listed as a warning to check yourself. A small rounding such as "20g" for a price is noted too. The AI runs **on your machine**, so your data stays yours. Optionally, **Why is it moving?** on every item page lets your AI look up recent news, patches and community talk and explain the price move, with numbered sources you can open. It is off until you turn it on, sends only short searches made of the item's name, and never your prices.
 
 <div align="center">
 <img src="assets/screens/briefing.png" alt="The Briefing page with a summary style menu, your notes for the AI and the latest briefing" width="92%">
@@ -197,7 +197,7 @@ Signing in is optional and only confirms that you are a supporter. Everything th
 ## Your data never leaves your PC
 
 - Your market history, characters and recipes stay on **your PC**. There are no accounts, no telemetry, no analytics and no third-party scripts.
-- The app only talks to **your own local Ollama**, to a **Discord webhook you add yourself**, to **GitHub** to ask for the newest release number so it can offer updates, and to the **free market feed** to download public market prices. You can turn the update check and the feed off in Settings. If you choose to sign in as a supporter, it also contacts the project's supporter sign-in, only to confirm that you are a supporter. Nothing about you or your data is sent. Updates are never installed without you pressing **Update now**.
+- The app only talks to **your own local AI server (Ollama or llama.cpp)**, to a **Discord webhook you add yourself**, to **GitHub** to ask for the newest release number so it can offer updates, and to the **free market feed** to download public market prices. You can turn the update check and the feed off in Settings. The optional web research, off until you turn it on, sends short searches made of an item's name and game words to the search you choose. If you choose to sign in as a supporter, it also contacts the project's supporter sign-in, only to confirm that you are a supporter. Nothing about you or your data is sent. Updates are never installed without you pressing **Update now**.
 - Your WoW account name is hidden in the sidebar by default, so you can share a screenshot or stream without leaking your Battle.net number.
 
 ---
@@ -208,7 +208,7 @@ Signing in is optional and only confirms that you are a supporter. Everything th
 |---|---|
 | **Windows 10 or 11** | 64-bit. No administrator rights needed. |
 | **World of Warcraft** | Installed, and logged in at least once. The guided setup adds the two small helper addons. |
-| **[Ollama](https://ollama.com)** *(optional)* | Only for the AI-written briefing. Everything else works without it. |
+| **[Ollama](https://ollama.com)** or **[llama.cpp](https://github.com/ggml-org/llama.cpp)** *(optional)* | Only for the AI-written briefing and the item explanations. Everything else works without it. |
 | **Auctionator** *(optional)* | Not needed. Prices it saved earlier can be imported. |
 
 ## Get started in a few minutes
