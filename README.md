@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.png" alt="WoW AH Watcher: know what to buy, craft and sell before the Auction House does" width="100%">
+<img src="assets/hero.png" alt="WoW AH Watcher: review what to buy, craft and sell on the Auction House" width="100%">
 
 <br>
 
@@ -10,7 +10,7 @@
 [![Support on Ko-fi](https://img.shields.io/badge/Support%20on-Ko--fi-ff5e5b?style=for-the-badge&labelColor=0a0e14&logo=ko-fi&logoColor=white)](https://ko-fi.com/nanidev)
 [![Website](https://img.shields.io/badge/Website-wowahwatcher.com-7db6ff?style=for-the-badge&labelColor=0a0e14)](https://wowahwatcher.com/)
 
-**Free for personal use &nbsp;·&nbsp; Your data stays on your PC &nbsp;·&nbsp; No accounts &nbsp;·&nbsp; No telemetry**
+**Free for personal use &nbsp;·&nbsp; Your data stays on your PC by default &nbsp;·&nbsp; No account required &nbsp;·&nbsp; No telemetry**
 
 </div>
 
@@ -18,12 +18,12 @@
 
 ## Stop guessing at the Auction House
 
-**WoW AH Watcher turns the Auction House's pile of prices into decisions.** It compares today's price with what an item *really* sells for, shows what buying a bigger batch would cost, and tells you in plain language what is worth buying, what is worth crafting, and what to leave alone. Start straight away with the free market feed, or scan the Auction House yourself. It also tells you honestly when its information is old.
+**WoW AH Watcher turns Auction House prices into useful market guidance.** Review price history, compare crafting and vendor opportunities, and see when information may be out of date. Start with the free market feed or scan the Auction House yourself.
 
-It runs quietly on your own PC, opens in your browser, and stays out of the game. Your market history, characters and recipes never leave your PC.
+The app runs on your PC and opens in your browser. Your game data stays on this PC unless you choose an optional feature that shares information. See [Your privacy and your choices](#your-privacy-and-your-choices).
 
 <div align="center">
-<img src="assets/screens/dashboard.png" alt="The dashboard: BUY signals, profitable crafts and a written briefing" width="92%">
+<img src="assets/screens/dashboard.png" alt="The dashboard: market signals, craft suggestions and a written briefing" width="92%">
 <br><sub>The dashboard: BUY signals, your best craft and a written briefing of the latest market data.</sub>
 </div>
 
@@ -41,52 +41,47 @@ Start with data on day one. The free market feed brings current prices and up to
 - You can switch the feed off in **Settings** (*Use the free market feed*) to use your own scans only.
 
 ### Scans the Auction House for you
-A small helper addon adds a **Scan** button to the Auction House window. Press it and the whole market is gathered, with the progress shown on the button. Leave automatic scanning on and it scans when you open the Auction House, at most once every five minutes (right-click the button to turn that off or on). Each market keeps its own short history, and the addon reminds you in chat when your last scan has become old. No other addon is needed.
+The included addon adds a **Scan** button to supported Auction House windows. Use it to update the market data shown in the app. You can also choose whether automatic scanning is on.
 
-### Looks at the price levels, not just the cheapest price
-The cheapest listing hides how fast the price climbs. The **Depth scan** button looks at the price levels behind it, so you see what buying 5, 20 or 100 really costs.
+### See more than the cheapest listing
+Use **Depth scan** to review additional price information and estimate the cost of a larger purchase. The item page, shopping list and AH arbitrage pages show this information when available.
 
-- After a scan it carries on by itself, starting with your own items. **Right-click** the button to choose **Off, Low, Medium or High**.
-- **Left-click** it for a full depth scan of the whole market. It warns you first, shows the progress and the time left, and can be stopped with a click and continued later.
-- **Shift-click** starts the scan of your chosen level right away. **Ctrl-click** starts the full depth scan over from the beginning.
-- If the Auction House goes quiet it waits, carries on more slowly and asks again for what it missed.
+### Review market signals
+Items can show **BUY**, **SELL-HOLD** or **WATCH** signals. Tags such as **Thin**, **Old price**, **Volatile** or **Falling** point out when a price may need extra care. Review the item's current information and check the live Auction House before trading.
 
-Price levels are used where they matter: the item page shows what buying 1, 5, 20 or 100 costs, the shopping list prices the materials for the whole list together, and AH arbitrage shows the average price of a small batch. Levels that are old or do not agree with the scan are left out, and the item page says so. The top bar shows how many items the latest market data covers, how many have usable price levels and how recent the newest are.
-
-### Finds the real bargains
-Every item in the latest market data gets a signal: **BUY**, **SELL-HOLD** or **WATCH**. A BUY means the price is well below what the item usually sells for, it still makes a profit after the Auction House cut, and there is enough history and supply to trust it. Items that are **Thin** (too few listings), **Old price** (the item's price is old), **Volatile** (prices swing too much) or **Falling** (the last few days sit well below the days before) are never marked BUY, so a one-listing fluke or a price that is still dropping never shows up as a "deal".
+The item page, shopping list and AH arbitrage pages help you compare prices for the items and quantities you select.
 
 <div align="center">
 <img src="assets/screens/market.png" alt="The Market page with presets, filters, saved views and signal chips" width="92%">
 <br><sub>Market: search and filter thousands of items, jump to presets like <i>Buy now</i> or <i>Deep discounts</i>, and save your own views.</sub>
 </div>
 
-### Shows the true profit of every craft
-Crafting is costed from the recipes **your characters actually know**. Every material is priced at the cheaper of its Auction House price and its vendor price, the 5% Auction House cut is taken off, and you see the net profit and margin. A vendor price only counts when the vendor has **unlimited stock**, so limited-stock items are never treated as always buyable. Reputation discounts are already in the vendor price. Vendor-bought materials carry a **Vendor** label, and crafts your characters cannot make are flagged. If a price is missing, the craft says **"price unknown"**. It never invents a total. Search by name, or press **Show all**, to find any priced craft, not just the top few.
+### Compare crafting and vendor opportunities
+The Crafting page uses recipes your characters know and shows the available material prices alongside estimated results. Vendor availability and missing prices are clearly marked. The Vendor flips page helps compare vendor and Auction House prices; check the current listings before buying.
 
 <div align="center">
 <img src="assets/screens/crafting.png" alt="The Crafting page showing ingredients, craft cost, net profit and margin" width="92%">
-<br><sub>Crafting: every ingredient, the real cost, and the profit after the Auction House cut.</sub>
+<br><sub>Crafting: review ingredient prices and estimated results for recipes you know.</sub>
 </div>
 
 ### Spots flips between the Auction House and vendors
-The **Vendor flips** page lists items that are worth more somewhere else than where they are sold, in both directions: items you can **buy on the Auction House for less than a vendor pays**, and items a **vendor sells for less than they fetch on the Auction House** after the 5% cut. Every price comes from your own scan or your own game, never a guess. The page tells you when a vendor's stock is not confirmed, leaves out old prices and shows how many it skipped. Check the listings before you buy.
+The **Vendor flips** page helps compare vendor and Auction House prices in both directions. It marks uncertain availability and out-of-date information. Check current listings before buying.
 
 <div align="center">
 <img src="assets/screens/vendorflips.png" alt="The Vendor flips page with trades between the Auction House and vendors" width="92%">
 <br><sub>Vendor flips: both directions, with stock and price age flagged.</sub>
 </div>
 
-### Compares the Auction Houses
-**AH arbitrage** compares the faction Auction Houses with the neutral one and lists items that cost clearly less at one than they sell for at the other, after the cut. Each side shows how old its scan is, and when buying a few costs more than the cheapest listing, the average price of that batch is shown and the profit uses it.
+### Compares Auction House markets
+**AH arbitrage** helps you compare prices across supported Auction Houses and shows when the available data may be out of date. Check current listings at both Auction Houses before trading.
 
 <div align="center">
-<img src="assets/screens/arbitrage.png" alt="The AH arbitrage page listing items that cost less at one Auction House than they sell for at the other" width="92%">
-<br><sub>AH arbitrage: the gaps between the Auction Houses, with the average price of a small batch.</sub>
+<img src="assets/screens/arbitrage.png" alt="The AH arbitrage page comparing prices across Auction Houses" width="92%">
+<br><sub>AH arbitrage: compare prices across supported Auction Houses.</sub>
 </div>
 
 ### Plans your whole shopping trip
-Add the crafts you plan to make and how many of each. You get **one combined "what to buy" list**, priced for the whole list together using the price levels the addon saved, and a materials tree that compares buying a part with crafting it yourself, with the savings spelled out.
+Add the crafts you plan to make and how many of each. You get **one combined "what to buy" list**, plus a materials tree that compares buying a part with crafting it yourself.
 
 <div align="center">
 <img src="assets/screens/shopping.png" alt="The shopping list with a combined materials list and a buy-versus-craft tree" width="92%">
@@ -94,7 +89,7 @@ Add the crafts you plan to make and how many of each. You get **one combined "wh
 </div>
 
 ### Shows what you own, and what it is worth
-The **My items** page lists what every character carries in their bags and bank, what sits in the warband bank, and what is listed on the Auction House, valued at the lowest price in the latest market data. Each item carries its market signal, so you can see at a glance which of your stock is at a sell price, which of your auctions have been undercut, and what you hold in total. Every place shows how old its scan is, and items with no price are counted separately instead of guessed. It needs the small Data helper addon, which the guided setup installs.
+The **My items** page brings together your characters' holdings and Auction House listings, with market signals and clear freshness labels. It needs the helper addon, which the guided setup installs.
 
 <div align="center">
 <img src="assets/screens/myitems.png" alt="The My items page with each character's items, their market signals and what they are worth" width="92%">
@@ -110,15 +105,15 @@ A live **Alerts** feed announces each new BUY deal once, with a badge in the sid
 </div>
 
 ### Explains every price
-Each item page charts its price history, lists the notable days and shows **what is listed**: what buying 1, 5, 20 or 100 would cost, a price wall and a buyout option for the number of units you enter. Every figure has a plain definition: the **Typical range** is the usual span of daily prices, so one spike cannot distort it; **Cheaper than** shows how today's price compares with recent days; and the **sell target** stays close to the item's usual daily low. The same definitions are in the app's Help.
+Each item page shows price history, notable changes, current listings and the item's market signal. You can compare the cost of different purchase sizes and review why an item received its signal. Check current listings before trading.
 
 <div align="center">
-<img src="assets/screens/item.png" alt="An item page with price history chart, the price levels of what is listed and the reason for its signal" width="92%">
+<img src="assets/screens/item.png" alt="An item page with price history chart, current listings and the reason for its signal" width="92%">
 <br><sub>Item page: the chart, what buying really costs, the fair price, and the reason behind the signal.</sub>
 </div>
 
-### Writes you a briefing
-After each scan or feed update you get a short, readable briefing: what to buy now, why, and what to watch. It is built by fixed rules from your data, so it always works. If you run [Ollama](https://ollama.com) or [llama.cpp](https://github.com/ggml-org/llama.cpp) on your PC, a local AI can rewrite it as a flowing summary in the style you choose (**Coach**, **Quick flip**, **Crafter** or **Cautious**), and you can add your own notes ("more players reached this skill since launch, so supply is growing") that the AI weighs against the numbers. You watch the summary being written, with live progress, and can stop it at any time. A burst of scans gives one briefing, not a pile of them. Every figure the AI quotes is checked against your data first; what it wrote is always shown, and anything that does not match — a price or an item that is not in your data — is listed as a warning to check yourself. A small rounding such as "20g" for a price is noted too. The AI runs **on your machine**, so your data stays yours. Optionally, **Why is it moving?** on every item page lets your AI look up recent news, patches and community talk and explain the price move, with numbered sources you can open. It is off until you turn it on, sends only short searches made of the item's name, and never your prices.
+### Get a market briefing and research
+The app provides a written briefing, with optional AI summaries through Ollama or llama.cpp. Choose a summary style in Settings. Optional web research can add recent context and links to sources on item pages, in briefings and in the trade advisor. Choose a search provider and language in Settings, and adjust **Avoid rate limits** for your setup. These options are off until enabled. If you use a remote AI server, it receives the market information needed for the summary; see the privacy notes below.
 
 <div align="center">
 <img src="assets/screens/briefing.png" alt="The Briefing page with a summary style menu, your notes for the AI and the latest briefing" width="92%">
@@ -139,10 +134,10 @@ Turn on **Streamer mode** with one switch and everything personal is blurred: ch
 
 The whole app is free. Supporters (a coffee on Ko-fi unlocks it) can sign in once on the app's Supporter page to unlock a few extras:
 
-- **Trade advisor:** turns your bags, bank and mail and the market into a plan of what to sell, buy, craft and keep.
-- **Profit ledger and goals:** what you earned over 7 days, 30 days and in total, per item and week by week, with a weekly or monthly gold goal.
-- **Best days:** a weekday heat map of when prices are usually lowest and highest, for the whole market, your items and your watchlist.
-- **Signal scorecard:** replays the Buy signal over your own history to show how often it was right.
+- **Trade advisor:** suggestions based on your holdings and current market information.
+- **Profit ledger and goals:** review recorded purchases and sales and track a weekly or monthly gold goal.
+- **Best days:** review when prices have tended to be more favorable for the market, your items and your watchlist.
+- **Signal scorecard:** review how past signals performed based on your own history.
 - **Remote dashboard:** a read-only dashboard for your home network that adapts to phones, tablets and PCs.
 
 Signing in is optional and only confirms that you are a supporter. Everything that was free stays free.
@@ -153,8 +148,8 @@ Signing in is optional and only confirms that you are a supporter. Everything th
 </div>
 
 <div align="center">
-<img src="assets/screens/ledger.png" alt="The Profit ledger with a monthly goal, week by week results and profit per item" width="92%">
-<br><sub>Profit ledger: your real sales and purchases, a monthly goal with a pace line, and the true profit per item.</sub>
+<img src="assets/screens/ledger.png" alt="The Profit ledger with results and a monthly goal" width="92%">
+<br><sub>Profit ledger: review your recorded sales and purchases and track a monthly goal.</sub>
 </div>
 
 <div align="center">
@@ -163,13 +158,13 @@ Signing in is optional and only confirms that you are a supporter. Everything th
 </div>
 
 <div align="center">
-<img src="assets/screens/advisor.png" alt="The Trade advisor with items to sell now, items to buy and profitable crafts" width="92%">
-<br><sub>Trade advisor: a plan for today built from what you hold and the current market.</sub>
+<img src="assets/screens/advisor.png" alt="The Trade advisor with suggestions based on holdings and market information" width="92%">
+<br><sub>Trade advisor: suggestions based on your holdings and current market information.</sub>
 </div>
 
 <div align="center">
-<img src="assets/screens/scorecard.png" alt="The Signal scorecard showing how past BUY signals played out" width="92%">
-<br><sub>Signal scorecard: how often the Buy signal really paid off, replayed over your own history.</sub>
+<img src="assets/screens/scorecard.png" alt="The Signal scorecard reviewing past BUY signals" width="92%">
+<br><sub>Signal scorecard: review how past signals performed based on your own history.</sub>
 </div>
 
 <sub>All screenshots use made-up characters and prices.</sub>
@@ -180,25 +175,30 @@ Signing in is optional and only confirms that you are a supporter. Everything th
 
 | | |
 |---|---|
-| **Watchlist** | Follow the items you care about. Suggestions are built from your own market history, never from a built-in list. |
-| **Every game version** | Retail, WoW: Forever, Burning Crusade Classic Anniversary, Mists of Pandaria Classic and Classic Era. A market switcher in the sidebar picks the market, and each market keeps its own history. |
-| **Backup and restore** | One zip with your settings, lists and price history, and a guided way to put it back. |
-| **Saved Market views** | Save a set of filters under a name and reopen it with one click. |
-| **CSV download** | Take the whole market table into a spreadsheet. |
-| **Honest freshness labels** | The age comes from the time the prices were taken, from your scan or from the free feed. Fresh (under an hour), aging, stale and very old data are labelled, and old prices never pose as a deal. |
-| **Guided setup** | Finds your WoW account, helps you install the two small helper addons (one scans the market, one saves item names, categories, vendor prices and recipes), and tells you exactly what is missing. |
+| **Watchlist** | Follow the items you care about and see them in your market views. |
+| **Every game version** | Retail, WoW: Forever, Burning Crusade Classic Anniversary, Mists of Pandaria Classic and Classic Era. Choose a market in the sidebar. |
+| **Backup and restore** | Save your settings, lists and price history, then restore them later. |
+| **Saved Market views** | Save filters under a name and reopen them when needed. |
+| **CSV download** | Export the market table for your own use. |
+| **Honest freshness labels** | The app shows when market data may be out of date, so you can check current listings before acting. |
+| **Guided setup** | Helps you choose a WoW account, install the helper addons and resolve setup issues. |
 | **Gold, silver and copper** | Every price uses the in-game coin colours, everywhere in the app. |
 | **Runs like a normal Windows app** | No console window. It opens in your browser, and a tray icon lets you open, restart or quit it, and start it with Windows. |
-| **Item names and categories** | The Names helper addon records real item names, battle pet names, item categories and what vendors pay, so prices are not shown as bare numbers and the Market can be filtered by category. |
+| **Item names and categories** | The helper addon adds readable item names and categories to market listings. |
 | **Built-in Help** | A full guide to every page, the signals, the glossary and the in-game commands. |
 
 ---
 
-## Your data never leaves your PC
+## Your privacy and your choices
 
-- Your market history, characters and recipes stay on **your PC**. There are no accounts, no telemetry, no analytics and no third-party scripts.
-- The app only talks to **your own local AI server (Ollama or llama.cpp)**, to a **Discord webhook you add yourself**, to **GitHub** to ask for the newest release number so it can offer updates, and to the **free market feed** to download public market prices. You can turn the update check and the feed off in Settings. The optional web research, off until you turn it on, sends short searches made of an item's name and game words to the search you choose (DuckDuckGo, Warcraft Wiki and Wowhead news, or your own SearXNG server). If you choose to sign in as a supporter, it also contacts the project's supporter sign-in, only to confirm that you are a supporter. Nothing about you or your data is sent. Updates are never installed without you pressing **Update now**.
-- Your WoW account name is hidden in the sidebar by default, so you can share a screenshot or stream without leaking your Battle.net number.
+Your game data is kept on this PC by default. Optional features may send information to the service you choose:
+
+- AI summaries send the briefing information they need, including item names, prices and your watchlist, to the configured AI server. If you use a remote server, its operator may be able to see that information; use one you trust.
+- Web research sends terms related to the selected item and game version to the search provider you choose. It does not send your prices or character details.
+- Discord receives item names and prices only if you add an alert webhook. Supporter sign-in is optional.
+- The market feed and update checks download public information. These services, and any search or AI provider you use, may see your internet address.
+
+The app does not use telemetry or analytics. Review the **Privacy** page in the app for details about its optional features.
 
 ---
 
@@ -207,17 +207,17 @@ Signing in is optional and only confirms that you are a supporter. Everything th
 | | |
 |---|---|
 | **Windows 10 or 11** | 64-bit. No administrator rights needed. |
-| **World of Warcraft** | Installed, and logged in at least once. The guided setup adds the two small helper addons. |
-| **[Ollama](https://ollama.com)** or **[llama.cpp](https://github.com/ggml-org/llama.cpp)** *(optional)* | Only for the AI-written briefing and the item explanations. Everything else works without it. |
+| **World of Warcraft** | Installed, and logged in at least once. The guided setup adds the two helper addons. |
+| **[Ollama](https://ollama.com)** or **[llama.cpp](https://github.com/ggml-org/llama.cpp)** *(optional)* | For AI summaries and research. The rest of the app works without them. |
 | **Auctionator** *(optional)* | Not needed. Prices it saved earlier can be imported. |
 
 ## Get started in a few minutes
 
 1. **[Download the latest release](https://github.com/nanidev/wowahwatcher/releases/latest)** and run `WoWAHWatcher-Setup-<version>.exe`. (Prefer no installer? Download the `.zip`, unzip it anywhere and run `WoWAHWatcher.exe`.)
 2. The dashboard **opens in your browser** by itself. Click **Set up your WoW account** and follow the guided setup.
-3. In game: open the Auction House and press **Scan** (or let it scan by itself), open your profession windows once, then log out or type `/reload`. The app notices within seconds and fills in.
+3. In game: open the Auction House and press **Scan**, open your profession windows once, then log out or type `/reload`. The app then shows the available market and crafting information.
 
-> **Windows SmartScreen:** the first build is not code-signed yet, so Windows may say *"Windows protected your PC"*. Click **More info**, then **Run anyway**. Every download comes with a `.sha256` file so you can check it is untouched.
+Download the app only from the official website or its linked release page. Do not disable Windows security protections to install software you do not trust.
 
 ---
 

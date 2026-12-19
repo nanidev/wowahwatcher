@@ -23,7 +23,7 @@
 <meta property="og:image:alt" content="WoW AH Watcher dashboard showing BUY signals, crafting profit and a written market briefing">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="WoW AH Watcher: Auction House scanner, market signals and crafting profit">
-<meta name="twitter:description" content="Free Windows app that tells you what to buy, craft and sell in the World of Warcraft Auction House. Your data stays on your PC.">
+<meta name="twitter:description" content="Free Windows app for WoW market prices, item research and crafting. Your game data stays on your PC unless you choose optional online features.">
 <meta name="twitter:image" content="https://wowahwatcher.com/assets/site/og-image.jpg?v=9">
 
 <link rel="icon" href="favicon.ico" sizes="any">
@@ -45,7 +45,7 @@
       "description": "A free Windows app with its own Auction House scanner and a free market feed with current prices and 30 days of price history. It shows BUY, SELL-HOLD and WATCH signals, true crafting profit, vendor flips, AH arbitrage, a shopping list and deal alerts for the World of Warcraft Auction House.",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "Windows 10, Windows 11",
-      "softwareVersion": "1.6.2",
+      "softwareVersion": "1.7.0",
       "url": "https://wowahwatcher.com/",
       "downloadUrl": "https://github.com/nanidev/wowahwatcher/releases/latest",
       "image": "https://wowahwatcher.com/assets/site/og-image.jpg",
@@ -67,20 +67,15 @@
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free for personal, non-commercial use" },
       "author": { "@type": "Person", "name": "nanidev", "url": "https://github.com/nanidev" },
       "featureList": [
-        "Free market feed: current prices and up to 30 days of hourly price history for Europe, the Americas, Korea and Taiwan, with no scan needed",
-        "Its own Auction House scanner: a Scan button, automatic scanning and price levels for the whole market",
-        "BUY, SELL-HOLD and WATCH signals from your own market history",
-        "Price levels show what buying 5, 20 or 100 really costs, on the item page, the shopping list and AH arbitrage",
-        "Crafting profit after the 5% Auction House cut, using vendor prices only where stock is unlimited",
-        "Vendor flips: items worth more at a vendor than where they are sold, both directions",
-        "AH arbitrage between the faction and neutral Auction Houses",
-        "Combined shopping list with buy-versus-craft comparison",
-        "My items: everything your characters carry, bank and have listed, valued with live market signals",
-        "Live deal alerts with optional Discord webhook",
-        "Optional local AI briefing through Ollama or llama.cpp, in four writing styles, with live progress and a Stop button", "Optional web research that explains why an item's price is moving, with numbered sources, written by your own local AI",
-        "Every game version, with a market switcher and separate history per market",
-        "Optional supporter extras: trade advisor, profit ledger, best days, signal scorecard, and remote dashboard",
-        "Your data stays on your PC, no accounts, no telemetry"
+        "Free market feed with current prices and recent history for supported markets",
+        "Auction House scanner with market views",
+        "Market signals, item history and watchlists",
+        "Crafting, vendor comparisons, shopping lists and Auction House comparisons",
+        "Items, alerts and a written market briefing",
+        "Optional AI summaries and research through Ollama or llama.cpp",
+        "Choose a search provider and language, and adjust rate-limit settings",
+        "Optional supporter features including the trade advisor and profit ledger",
+        "Game data stays on your PC by default, with optional online features explained in the app"
       ]
     },
     {
@@ -97,20 +92,20 @@
         { "@type": "Question", "name": "What is the free market feed?", "acceptedAnswer": { "@type": "Answer", "text": "The free market feed gives the app current Auction House prices and up to 30 days of hourly price history for Europe, the Americas, Korea and Taiwan, so signals and charts work before you have scanned anything. Pick any market of your game version on the Game version and market page. Your own scan takes over whenever it is newer, and you can switch the feed off in Settings." } },
         { "@type": "Question", "name": "Which regions and game versions does the free feed cover?", "acceptedAnswer": { "@type": "Answer", "text": "European, American, Korean and Taiwanese markets. You can pick any market of the game version you are using, and WoW: Forever is shown per faction plus Blackwater. Classic Era, Burning Crusade Classic Anniversary, Hardcore, Season of Discovery and mainland China are not covered, so those keep using your own scans." } },
         { "@type": "Question", "name": "Do I need Auctionator?", "acceptedAnswer": { "@type": "Answer", "text": "No. WoW AH Watcher has its own scanner, and the guided setup installs the two small helper addons for you. If you already have prices saved by Auctionator, you can bring them in once from the Game version and market page." } },
-        { "@type": "Question", "name": "How does scanning work?", "acceptedAnswer": { "@type": "Answer", "text": "The helper addon adds a Scan button to the Auction House window. Press it to gather the whole market, or leave automatic scanning on and it scans when you open the Auction House, at most once every five minutes (right-click the button to turn that off or on). The Scan button is built for the modern Auction House window (WoW: Forever and Retail). On the older Classic versions you can import prices saved by Auctionator." } },
-        { "@type": "Question", "name": "What is the Depth scan?", "acceptedAnswer": { "@type": "Answer", "text": "The cheapest listing hides how fast the price climbs. The Depth scan button looks at the price levels behind it. After a market scan it carries on by itself at the level you chose (right-click the button for Off, Low, Medium or High); automatic depth runs wait five minutes between new starts. Left-click it for a full depth scan of the whole market: it warns you first, shows progress and time left, and can be stopped and continued later. Shift-click starts the scan of your chosen level right away, and Ctrl-click starts the full scan over from the beginning." } },
-        { "@type": "Question", "name": "Where are price levels used?", "acceptedAnswer": { "@type": "Answer", "text": "On the item page, which shows what buying 1, 5, 20 or 100 costs. In the shopping list, which prices the materials for the whole list together. And on AH arbitrage, which shows the average price of a small batch when it is higher than the cheapest listing. Price levels that are old or do not agree with the scan are left out, and the item page says so." } },
-        { "@type": "Question", "name": "Does it send my data anywhere?", "acceptedAnswer": { "@type": "Answer", "text": "No. Your market history, characters and recipes stay on your PC, and there are no accounts, no telemetry and no third-party scripts. The app only talks to your own local AI server (Ollama or llama.cpp), to a Discord webhook if you add one, to GitHub to ask for the newest release number, and to the free market feed to download public market prices (you can turn both of those off in Settings). If you switch on the optional web research, it sends short searches made of an item's name and game words to the search you choose (DuckDuckGo, Warcraft Wiki and Wowhead news, or your own SearXNG server), and nothing else. If you choose to sign in as a supporter, it also contacts the project's supporter sign-in, only to confirm that you are a supporter. Nothing about you or your data is sent." } },
-        { "@type": "Question", "name": "Does it modify or automate World of Warcraft?", "acceptedAnswer": { "@type": "Answer", "text": "No. The app never touches the game. The helper addons ask the Auction House for prices the way you would by searching, and only when you press a button or open the Auction House. The app reads the files they save after you log out or type /reload. Nothing is bought, sold or posted for you." } },
-        { "@type": "Question", "name": "Do I need Ollama, llama.cpp or an AI model?", "acceptedAnswer": { "@type": "Answer", "text": "No. The AI is optional. Without it you still get a clear written briefing built from fixed rules. With Ollama or llama.cpp running, a local AI can rewrite the briefing as a flowing summary on your own machine." } },
-        { "@type": "Question", "name": "How is crafting profit calculated?", "acceptedAnswer": { "@type": "Answer", "text": "Each material is priced at the cheaper of its Auction House price and its vendor price, but a vendor price only counts when the vendor has unlimited stock. Reputation discounts are already in the vendor price. The 5% Auction House cut is taken off the sale price, and you see the net profit and margin. Materials you can only get from a vendor are labelled, and crafts your characters cannot make are flagged. If a price is missing, the craft shows price unknown instead of inventing a total." } },
-        { "@type": "Question", "name": "What are vendor flips?", "acceptedAnswer": { "@type": "Answer", "text": "Vendor flips lists items that are worth more somewhere else than where they are sold: ones you can buy on the Auction House for less than a vendor pays, and ones a vendor sells for less than they fetch on the Auction House after the 5% cut. Every price comes from your own scan or your own game. The page says when a vendor's stock is not confirmed and leaves out old prices." } },
+        { "@type": "Question", "name": "How does scanning work?", "acceptedAnswer": { "@type": "Answer", "text": "Use the Scan button on supported Auction House windows to update market information. Automatic scanning can also be turned on or off. For other game versions, you can import Auctionator prices when available." } },
+        { "@type": "Question", "name": "What is the Depth scan?", "acceptedAnswer": { "@type": "Answer", "text": "Depth scan adds information that can help you judge the cost of a larger purchase. See the in-app Help for the available controls." } },
+        { "@type": "Question", "name": "Where is depth information used?", "acceptedAnswer": { "@type": "Answer", "text": "Where available, item pages, the shopping list and AH arbitrage use additional price information to help you compare purchases." } },
+        { "@type": "Question", "name": "Does it send my data anywhere?", "acceptedAnswer": { "@type": "Answer", "text": "Your game data stays on your PC by default. Optional AI summaries send briefing information, including item names, prices and your watchlist, to the configured AI server. If that server is remote, its operator may be able to see the information. Optional web research sends terms related to an item and game version to the search provider you choose, but not your prices or character details. Discord receives alerts only if you configure a webhook; supporter sign-in is optional. Online services may see your internet address. See the app's Privacy page for details." } },
+        { "@type": "Question", "name": "Does it modify or automate World of Warcraft?", "acceptedAnswer": { "@type": "Answer", "text": "No. The app does not interact with the game directly. Its helper addons provide market information and item details while you play; they never buy, sell or post items for you." } },
+        { "@type": "Question", "name": "Do I need Ollama, llama.cpp or an AI model?", "acceptedAnswer": { "@type": "Answer", "text": "No. AI is optional. Ollama and llama.cpp are supported for AI summaries and research, and the built-in briefing remains available without them." } },
+        { "@type": "Question", "name": "What does the Crafting page show?", "acceptedAnswer": { "@type": "Answer", "text": "The Crafting page shows recipes your characters know, available material prices and estimated results. Vendor availability and missing prices are clearly marked." } },
+        { "@type": "Question", "name": "What are vendor flips?", "acceptedAnswer": { "@type": "Answer", "text": "Vendor flips help compare Auction House and vendor prices. The page marks uncertain availability and old information; check current listings before trading." } },
         { "@type": "Question", "name": "Which World of Warcraft versions work?", "acceptedAnswer": { "@type": "Answer", "text": "The app looks for the retail, classic and forever game folders. If your install is somewhere unusual, you can choose the WoW folder yourself in Settings." } },
         { "@type": "Question", "name": "Does it run on Mac or Linux?", "acceptedAnswer": { "@type": "Answer", "text": "Not at the moment. WoW AH Watcher is a Windows 10 and Windows 11 (64-bit) app." } },
-        { "@type": "Question", "name": "Windows says \"Windows protected your PC\". Is that normal?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The first builds are not code-signed yet, so Windows SmartScreen may warn you. Click More info, then Run anyway. Every download ships with a .sha256 file so you can verify it is untouched." } },
-        { "@type": "Question", "name": "Why is a cheap-looking item not marked BUY?", "acceptedAnswer": { "@type": "Answer", "text": "A BUY needs a price well below what the item usually sells for, a profit after the 5% Auction House cut, enough history and enough supply. Items that are Thin, Old price, Volatile or Falling are never marked BUY, even when they look cheap. The item page gives the reason." } },
-        { "@type": "Question", "name": "Can the AI make up numbers?", "acceptedAnswer": { "@type": "Answer", "text": "Every figure in an AI summary is compared with the data the app calculated. What the AI wrote is always shown; if a price or item does not match, the page lists it as a warning so you can check it yourself." } },
-        { "@type": "Question", "name": "How up to date are the prices?", "acceptedAnswer": { "@type": "Answer", "text": "The top bar shows when your own addon scan and the online feed were last updated, and the app uses whichever is newer. Data is labelled fresh, aging, stale or very old, and old prices are never presented as a deal. The feed is refreshed about every hour, and when you scan in game the app updates within seconds." } }
+        { "@type": "Question", "name": "Windows says \"Windows protected your PC\". Is that normal?", "acceptedAnswer": { "@type": "Answer", "text": "Windows may show a SmartScreen warning. If you downloaded the app from the official website or its linked release page and trust it, click More info, then Run anyway. Do not continue with files from other sources." } },
+        { "@type": "Question", "name": "Why is an item not marked BUY?", "acceptedAnswer": { "@type": "Answer", "text": "Market signals reflect the available price information. Tags such as Thin, Old price, Volatile or Falling can mean a price needs extra care. Open the item page for its explanation and check the live Auction House before trading." } },
+        { "@type": "Question", "name": "Can the AI make up numbers?", "acceptedAnswer": { "@type": "Answer", "text": "AI-generated information can be mistaken. Treat it as guidance, review the app's market information and check current Auction House listings before acting." } },
+        { "@type": "Question", "name": "How up to date are the prices?", "acceptedAnswer": { "@type": "Answer", "text": "The app shows when market information was last updated and warns when it may be out of date. Scan again or check current listings before making a trade." } }
       ]
     }
   ]
@@ -146,8 +141,8 @@
   <section class="hero" aria-labelledby="hero-title">
     <div class="wrap">
       <div class="reveal in"><span class="pill"><b>FREE</b> Windows app for World of Warcraft</span></div>
-      <h1 id="hero-title" class="reveal in" style="--d:.08s">Know what to buy, craft and sell. <span class="grad">Before the Auction House does.</span></h1>
-      <p class="lead reveal in" style="--d:.16s">WoW AH Watcher turns Auction House prices into plain-language decisions: real bargains, true crafting profit, vendor flips, deals between Auction Houses and a shopping list that does the maths. Start straight away with the free market feed, or scan the Auction House yourself. Quietly, on your own PC.</p>
+      <h1 id="hero-title" class="reveal in" style="--d:.08s">Understand what to buy, craft and sell. <span class="grad">Make informed Auction House decisions.</span></h1>
+      <p class="lead reveal in" style="--d:.16s">WoW AH Watcher helps you review Auction House prices, item history, crafting opportunities and vendor comparisons. Start with the free market feed or scan the Auction House yourself. Your game data stays on this PC by default; optional AI and web research use the services you choose.</p>
       <div class="cta-row reveal in" style="--d:.24s">
         <a class="btn btn-gold btn-lg" data-dl="setup" href="https://github.com/nanidev/wowahwatcher/releases/latest">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
@@ -158,27 +153,27 @@
       <p class="dl-alt reveal in" style="--d:.28s">Prefer no installer? <a data-dl="zip" href="https://github.com/nanidev/wowahwatcher/releases/latest">Download the .zip instead</a></p>
       <div class="trust reveal in" style="--d:.32s">
         <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free for personal use</span>
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Your data stays on your PC</span>
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>No accounts, no telemetry</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Your game data stays local by default</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>No account required, no telemetry</span>
         <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Windows 10 &amp; 11</span>
       </div>
 
       <div class="stage" id="stage">
-        <div class="float f1" aria-hidden="true"><span class="ic">BUY</span><span>Below the fair price<small>Enough history to trust it</small></span></div>
-        <div class="float f2" aria-hidden="true"><span class="ic">+%</span><span>Craft profit, after the cut<small>Every material priced</small></span></div>
+        <div class="float f1" aria-hidden="true"><span class="ic">BUY</span><span>Market opportunity<small>Check the item details</small></span></div>
+        <div class="float f2" aria-hidden="true"><span class="ic">+%</span><span>Craft estimate<small>Review material prices</small></span></div>
         <div class="float f3" aria-hidden="true"><span class="ic">NEW</span><span>New deal spotted<small>Announced once, never nagged</small></span></div>
         <div class="device" id="device">
-          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><em>localhost:5186</em></div>
+          <div class="bar" aria-hidden="true"><i></i><i></i><i></i><em>WoW AH Watcher</em></div>
           <img src="assets/site/dashboard-1600.webp" srcset="assets/site/dashboard-800.webp 800w, assets/site/dashboard-1600.webp 1600w" sizes="(max-width: 1100px) 100vw, 1060px" width="1600" height="1000" fetchpriority="high" alt="The WoW AH Watcher dashboard with BUY signals, your best craft and a written briefing of the latest market data">
           <div class="glare" aria-hidden="true"></div>
         </div>
       </div>
 
       <div class="stats reveal">
-        <div class="stat"><b data-count="100" data-suffix="%">100%</b><span>of your data stays on your PC</span></div>
+        <div class="stat"><b>Local</b><span>by default, with optional online features</span></div>
         <div class="stat"><b data-count="3">3</b><span>clear signals per item</span></div>
-        <div class="stat"><b data-count="5" data-suffix="%">5%</b><span>Auction House cut counted</span></div>
-        <div class="stat"><b>0</b><span>accounts, trackers or uploads</span></div>
+        <div class="stat"><b>Optional</b><span>AI, search and supporter sign-in</span></div>
+        <div class="stat"><b>0</b><span>analytics or ads</span></div>
       </div>
     </div>
   </section>
@@ -192,8 +187,8 @@
         <p class="lead">Three steps, and the second one happens by itself.</p>
       </div>
       <div class="steps">
-        <article class="step reveal" style="--d:0s"><div class="n">1</div><h3>Scan in game</h3><p>Open the Auction House and press Scan, or let it scan by itself when you open the window, at most once every five minutes. Open your profession windows once, then log out or type <code>/reload</code> so the game saves its data. No time to scan? The free market feed shows current prices and history straight away.</p></article>
-        <article class="step reveal" style="--d:.12s"><div class="n">2</div><h3>The app notices</h3><p>WoW AH Watcher reads those saved files within seconds, compares today's price with what each item really sells for, checks the price levels behind it and prices every craft.</p></article>
+        <article class="step reveal" style="--d:0s"><div class="n">1</div><h3>Scan in game</h3><p>Open the Auction House and press Scan, or turn on automatic scanning. Open your profession windows once, then log out or type <code>/reload</code> so the app can show your data. The free market feed also provides supported market prices and history.</p></article>
+        <article class="step reveal" style="--d:.12s"><div class="n">2</div><h3>The app notices</h3><p>The app brings market prices and item information together so you can review opportunities, plan crafts and decide what to watch.</p></article>
         <article class="step reveal" style="--d:.24s"><div class="n">3</div><h3>You decide</h3><p>See what to buy, what to craft and what to leave alone, in plain language, with an honest label whenever the information is old.</p></article>
       </div>
     </div>
@@ -209,32 +204,32 @@
       </div>
       <div class="show reveal" id="tour">
         <div class="tabs" role="tablist" aria-label="App pages" aria-orientation="vertical">
-          <button class="tab" role="tab" id="t0" aria-controls="viewer" aria-selected="true"><strong>Dashboard</strong><p>Your best BUY signals, your most profitable craft and a written briefing, all on one calm page.</p></button>
-          <button class="tab" role="tab" id="t1" aria-controls="viewer" aria-selected="false" tabindex="-1"><strong>Market</strong><p>Search and filter every scanned item, jump to presets like Buy now or Deep discounts, and save your own views.</p></button>
-          <button class="tab" role="tab" id="t2" aria-controls="viewer" aria-selected="false" tabindex="-1"><strong>Crafting</strong><p>Every ingredient, the real cost and the profit after the Auction House cut, for the recipes your characters know.</p></button>
-          <button class="tab" role="tab" id="t3" aria-controls="viewer" aria-selected="false" tabindex="-1"><strong>Vendor flips</strong><p>Items worth more at a vendor than where they are sold, both ways, with stock and price age flagged.</p></button>
-          <button class="tab" role="tab" id="t10" aria-controls="viewer" aria-selected="false" tabindex="-1"><strong>AH arbitrage</strong><p>Compares the faction Auction Houses with the neutral one and lists items that cost clearly less at one than they sell for at the other, after the cut.</p></button>
-          <button class="tab" role="tab" id="t4" aria-controls="viewer" aria-selected="false" tabindex="-1"><strong>Shopping list</strong><p>One combined list of everything to buy, priced for the whole list together, and where crafting a part beats buying it.</p></button>
-          <button class="tab" role="tab" id="t5" aria-controls="viewer" aria-selected="false" tabindex="-1"><strong>Alerts</strong><p>Each new deal announced once, with the price to stay under. Optional Discord webhook for your phone.</p></button>
-          <button class="tab" role="tab" id="t6" aria-controls="viewer" aria-selected="false" tabindex="-1"><strong>Item page</strong><p>The price history chart, what buying 1, 5, 20 or 100 would really cost, the fair price and the plain-language reason behind every signal.</p></button>
-          <button class="tab" role="tab" id="t7" aria-controls="viewer" aria-selected="false" tabindex="-1"><strong>Briefing</strong><p>A short readable summary of the latest market data. Pick a writing style and add your own notes to steer the optional local AI.</p></button>
-          <button class="tab" role="tab" id="t8" aria-controls="viewer" aria-selected="false" tabindex="-1"><strong>My items</strong><p>Everything your characters carry, keep in the bank and have listed, valued at market prices and tagged with the same signals.</p></button>
-          <button class="tab" role="tab" id="t9" aria-controls="viewer" aria-selected="false" tabindex="-1"><strong>Streamer mode</strong><p>One click blurs names, folders and gold, and you choose whether your items stay visible, so you can stream or share a screenshot safely.</p></button>
+          <button class="tab" role="tab" id="t0" aria-controls="viewer" aria-selected="true"><strong>Dashboard</strong><p>Your market signals, watchlist and written briefing in one place.</p></button>
+          <button class="tab" role="tab" id="t1" aria-controls="viewer" aria-selected="false" tabindex="-1"><strong>Market</strong><p>Search and filter market information, use presets and save your own views.</p></button>
+          <button class="tab" role="tab" id="t2" aria-controls="viewer" aria-selected="false" tabindex="-1"><strong>Crafting</strong><p>Review known recipes, material prices and estimated results.</p></button>
+          <button class="tab" role="tab" id="t3" aria-controls="viewer" aria-selected="false" tabindex="-1"><strong>Vendor flips</strong><p>Compare vendor and Auction House prices and review availability.</p></button>
+          <button class="tab" role="tab" id="t10" aria-controls="viewer" aria-selected="false" tabindex="-1"><strong>AH arbitrage</strong><p>Compare prices across supported Auction Houses and review available information.</p></button>
+          <button class="tab" role="tab" id="t4" aria-controls="viewer" aria-selected="false" tabindex="-1"><strong>Shopping list</strong><p>Build a combined list of materials and compare buying with crafting.</p></button>
+          <button class="tab" role="tab" id="t5" aria-controls="viewer" aria-selected="false" tabindex="-1"><strong>Alerts</strong><p>Review new market opportunities, with optional Discord alerts.</p></button>
+          <button class="tab" role="tab" id="t6" aria-controls="viewer" aria-selected="false" tabindex="-1"><strong>Item page</strong><p>Review price history, current listings and the item's market signal.</p></button>
+          <button class="tab" role="tab" id="t7" aria-controls="viewer" aria-selected="false" tabindex="-1"><strong>Briefing</strong><p>A readable summary of the latest market information, with optional AI and web research.</p></button>
+          <button class="tab" role="tab" id="t8" aria-controls="viewer" aria-selected="false" tabindex="-1"><strong>My items</strong><p>Review your characters' holdings, listings and current market information.</p></button>
+          <button class="tab" role="tab" id="t9" aria-controls="viewer" aria-selected="false" tabindex="-1"><strong>Streamer mode</strong><p>Blur personal details before sharing your screen, and choose whether your items stay visible.</p></button>
         </div>
         <div class="viewer" id="viewer" role="tabpanel" aria-live="polite">
           <div class="device">
-            <div class="bar" aria-hidden="true"><i></i><i></i><i></i><em>localhost:5186</em></div>
+            <div class="bar" aria-hidden="true"><i></i><i></i><i></i><em>WoW AH Watcher</em></div>
             <div class="shots">
               <img class="on" src="assets/site/dashboard-1600.webp" srcset="assets/site/dashboard-800.webp 800w, assets/site/dashboard-1600.webp 1600w" sizes="(max-width: 1000px) 100vw, 760px" width="1600" height="1000" alt="Dashboard page with BUY signals, best craft and briefing" loading="lazy">
               <img src="assets/site/market-1600.webp" srcset="assets/site/market-800.webp 800w, assets/site/market-1600.webp 1600w" sizes="(max-width: 1000px) 100vw, 760px" width="1600" height="1000" alt="Market page with presets, filters, saved views and signal chips" loading="lazy">
-              <img src="assets/site/crafting-1600.webp" srcset="assets/site/crafting-800.webp 800w, assets/site/crafting-1600.webp 1600w" sizes="(max-width: 1000px) 100vw, 760px" width="1600" height="1000" alt="Crafting page showing ingredients, craft cost, net profit and margin" loading="lazy">
-              <img src="assets/site/vendorflips-1600.webp" srcset="assets/site/vendorflips-800.webp 800w, assets/site/vendorflips-1600.webp 1600w" sizes="(max-width: 1000px) 100vw, 760px" width="1600" height="1000" alt="Vendor flips page listing items to buy at the Auction House and sell to a vendor, and the reverse" loading="lazy">
-              <img src="assets/site/arbitrage-1600.webp" srcset="assets/site/arbitrage-800.webp 800w, assets/site/arbitrage-1600.webp 1600w" sizes="(max-width: 1000px) 100vw, 760px" width="1600" height="1000" alt="AH arbitrage page listing items that cost less at one Auction House than they sell for at the other, with the average price of a small batch" loading="lazy">
-              <img src="assets/site/shopping-1600.webp" srcset="assets/site/shopping-800.webp 800w, assets/site/shopping-1600.webp 1600w" sizes="(max-width: 1000px) 100vw, 760px" width="1600" height="1000" alt="Shopping list with a combined materials list priced from price levels and a buy-versus-craft tree" loading="lazy">
-              <img src="assets/site/alerts-1600.webp" srcset="assets/site/alerts-800.webp 800w, assets/site/alerts-1600.webp 1600w" sizes="(max-width: 1000px) 100vw, 760px" width="1600" height="1000" alt="Alerts feed listing new BUY deals with prices" loading="lazy">
-              <img src="assets/site/item-1600.webp" srcset="assets/site/item-800.webp 800w, assets/site/item-1600.webp 1600w" sizes="(max-width: 1000px) 100vw, 760px" width="1600" height="1000" alt="Item page with price history chart, the price levels of what is listed and the reason for its signal" loading="lazy">
-              <img src="assets/site/briefing-1600.webp" srcset="assets/site/briefing-800.webp 800w, assets/site/briefing-1600.webp 1600w" sizes="(max-width: 1000px) 100vw, 760px" width="1600" height="1000" alt="Briefing page with a summary style menu, notes for the AI and the latest written briefing" loading="lazy">
-              <img src="assets/site/myitems-1600.webp" srcset="assets/site/myitems-800.webp 800w, assets/site/myitems-1600.webp 1600w" sizes="(max-width: 1000px) 100vw, 760px" width="1600" height="1000" alt="My items page listing what each character carries, keeps in the bank and has on the auction house, with market signals and worth" loading="lazy">
+              <img src="assets/site/crafting-1600.webp" srcset="assets/site/crafting-800.webp 800w, assets/site/crafting-1600.webp 1600w" sizes="(max-width: 1000px) 100vw, 760px" width="1600" height="1000" alt="Crafting page showing known recipes and estimated results" loading="lazy">
+              <img src="assets/site/vendorflips-1600.webp" srcset="assets/site/vendorflips-800.webp 800w, assets/site/vendorflips-1600.webp 1600w" sizes="(max-width: 1000px) 100vw, 760px" width="1600" height="1000" alt="Vendor flips page comparing Auction House and vendor prices" loading="lazy">
+              <img src="assets/site/arbitrage-1600.webp" srcset="assets/site/arbitrage-800.webp 800w, assets/site/arbitrage-1600.webp 1600w" sizes="(max-width: 1000px) 100vw, 760px" width="1600" height="1000" alt="AH arbitrage page comparing prices across Auction Houses" loading="lazy">
+              <img src="assets/site/shopping-1600.webp" srcset="assets/site/shopping-800.webp 800w, assets/site/shopping-1600.webp 1600w" sizes="(max-width: 1000px) 100vw, 760px" width="1600" height="1000" alt="Shopping list with combined materials and a buy-versus-craft comparison" loading="lazy">
+              <img src="assets/site/alerts-1600.webp" srcset="assets/site/alerts-800.webp 800w, assets/site/alerts-1600.webp 1600w" sizes="(max-width: 1000px) 100vw, 760px" width="1600" height="1000" alt="Alerts feed showing market opportunities" loading="lazy">
+              <img src="assets/site/item-1600.webp" srcset="assets/site/item-800.webp 800w, assets/site/item-1600.webp 1600w" sizes="(max-width: 1000px) 100vw, 760px" width="1600" height="1000" alt="Item page with price history and market information" loading="lazy">
+              <img src="assets/site/briefing-1600.webp" srcset="assets/site/briefing-800.webp 800w, assets/site/briefing-1600.webp 1600w" sizes="(max-width: 1000px) 100vw, 760px" width="1600" height="1000" alt="Briefing page with a summary style menu and the latest written briefing" loading="lazy">
+              <img src="assets/site/myitems-1600.webp" srcset="assets/site/myitems-800.webp 800w, assets/site/myitems-1600.webp 1600w" sizes="(max-width: 1000px) 100vw, 760px" width="1600" height="1000" alt="My items page with character holdings, market signals and current values" loading="lazy">
               <img src="assets/site/streamer-1600.webp" srcset="assets/site/streamer-800.webp 800w, assets/site/streamer-1600.webp 1600w" sizes="(max-width: 1000px) 100vw, 760px" width="1600" height="1000" alt="My items page in streamer mode with names and gold blurred while the items stay visible" loading="lazy">
 
             </div>
@@ -242,7 +237,7 @@
           <div class="cap" id="cap">
             <span class="cap-no" id="cap-no">01 / 11</span>
             <h3 class="cap-title" id="cap-title">Dashboard</h3>
-            <p class="cap-text" id="cap-text">Your best BUY signals, your most profitable craft and a written briefing, all on one calm page.</p>
+            <p class="cap-text" id="cap-text">Your market signals, craft suggestions and a written briefing, all on one calm page.</p>
           </div>
         </div>
       </div>
@@ -255,42 +250,41 @@
       <div class="center reveal">
         <span class="eyebrow">Built-in scanner</span>
         <h2 class="h2" id="scan-title">It scans the Auction House for you.</h2>
-        <p class="lead">A small helper addon gathers the whole market with one click, or by itself when you open the Auction House, at most once every five minutes; the app picks it up within seconds. No other addon is needed.</p>
+        <p class="lead">The included helper addon adds a Scan button to supported Auction House windows. Use it to update the market information shown in the app.</p>
       </div>
       <div class="bento">
         <article class="card span3 reveal">
           <span class="tag">Scan</span>
           <h3>One click scans the whole market</h3>
-          <p>A Scan button appears on the Auction House window and shows its progress. Leave automatic scanning on and it scans when you open the Auction House, at most once every five minutes; right-click the button to turn that off or on. Hover it to see how old your last scan is.</p>
+          <p>The Scan button updates market information and shows progress. Automatic scanning can be turned on or off from the button.</p>
           <ul class="mini">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Every market kept apart</b>, with a short history of earlier scans</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>A reminder in chat</b> when your last scan has become old</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Gear by item level</b> and battle pets priced properly</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Market choices</b> for the game version you play</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Freshness labels</b> to help spot older information</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Helpful item details</b> for gear and battle pets</span></li>
           </ul>
         </article>
 
         <article class="card span3 reveal" style="--d:.1s">
           <span class="tag">Depth scan</span>
           <h3>Price levels, not just the cheapest price</h3>
-          <p>The cheapest listing hides how fast the price climbs. The Depth scan button looks at the price levels behind it, so you see what buying 5, 20 or 100 really costs. After a scan it carries on by itself, starting with your own items. Right-click the button to choose Off, Low, Medium or High, or left-click it for a full depth scan of the whole market.</p>
+          <p>Use <strong>Depth scan</strong> to review additional price information that can help estimate larger purchases. The item page, shopping list and AH arbitrage pages show this information when available.</p>
           <ul class="mini">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Shift-click</b> starts the scan of your chosen level right away</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Ctrl-click</b> starts the full depth scan over from the beginning</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Progress and time left</b>, stop with a click and continue later</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Patient</b>: if the Auction House goes quiet it waits, carries on more slowly and asks again for what it missed</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Choose an available scan option from the control</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Follow progress in the app</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Use the resulting information where it is available</span></li>
           </ul>
         </article>
 
         <article class="card span2 reveal">
-          <span class="tag">Price levels</span>
-          <h3>Used where it counts</h3>
-          <p>The item page shows what buying 1, 5, 20 or 100 costs. The shopping list prices the materials for the whole list together. AH arbitrage shows the average price of a small batch when it is higher than the cheapest listing.</p>
+          <span class="tag">Market details</span>
+          <h3>Compare current information</h3>
+          <p>Item pages and shopping tools help you review available prices and compare purchase options. Check current listings before trading.</p>
         </article>
 
         <article class="card span2 reveal" style="--d:.1s">
           <span class="tag">Honesty</span>
-          <h3>Old levels never pass as fresh</h3>
-          <p>Price levels that are old or do not agree with the scan are left out, and the item page says so. The top bar shows how many items the latest market data covers, how many have usable price levels and how recent the newest are.</p>
+          <h3>Clear about older information</h3>
+          <p>Freshness labels and item details help you spot when market information may be out of date. Review current listings before acting.</p>
         </article>
 
         <article class="card span2 reveal" style="--d:.2s">
@@ -307,33 +301,33 @@
     <div class="wrap">
       <div class="center reveal">
         <span class="eyebrow">Features</span>
-        <h2 class="h2" id="feat-title">Everything you need to make gold. Nothing you don't.</h2>
-        <p class="lead">Built around one idea: tell the truth, in plain language, and never guess.</p>
+        <h2 class="h2" id="feat-title">Everything you need to explore the market.</h2>
+        <p class="lead">Clear market information, in plain language, with freshness labels when prices may have changed.</p>
       </div>
 
       <div class="bento">
         <article class="card span4 reveal">
           <span class="tag">Signals</span>
-          <h3>Finds the real bargains</h3>
-          <p>Every item gets one signal, based on the price history of your market from your scans and the free feed. A BUY needs a price well below what the item usually sells for, a profit after the Auction House cut, enough history and enough supply. Thin, Old price, Volatile and Falling items are never shown as BUY, so one-listing flukes and still-falling prices never pass as deals.</p>
+          <h3>Review potential opportunities</h3>
+          <p>Items can show BUY, SELL-HOLD or WATCH signals. Tags such as Thin, Old price, Volatile and Falling point out when a price may need extra care. Review the item's explanation and check the live Auction House before trading.</p>
           <div class="demo chips">
-            <div class="sig buy" style="--i:0"><b>BUY</b><span>Well below the fair price, and still a profit after the Auction House cut.</span></div>
-            <div class="sig hold" style="--i:1"><b>SELL-HOLD</b><span>Already near or above the fair price. Hold stock instead of buying more.</span></div>
-            <div class="sig watch" style="--i:2"><b>WATCH</b><span>Nothing stands out yet, or the item is Thin, Old price, Volatile or Falling and not safe to buy.</span></div>
+            <div class="sig buy" style="--i:0"><b>BUY</b><span>A potential opportunity to review before trading.</span></div>
+            <div class="sig hold" style="--i:1"><b>SELL-HOLD</b><span>A possible time to review items you already own.</span></div>
+            <div class="sig watch" style="--i:2"><b>WATCH</b><span>Keep an eye on the item; current information may need care.</span></div>
           </div>
         </article>
 
         <article class="card span2 reveal" style="--d:.1s">
           <span class="tag">Crafting</span>
-          <h3>The true profit of every craft</h3>
-          <p>Cheaper of Auction House or vendor price for each material, minus the 5% cut. Vendor prices only count when the vendor never runs out.</p>
+          <h3>Compare craft costs and returns</h3>
+          <p>Review known recipes, available material prices and estimated results. Vendor availability and missing prices are clearly marked.</p>
           <div class="demo receipt" aria-label="Illustrative crafting profit example">
             <div class="row"><span>Cloth &times; 12</span><span><span class="g">8g</span> <span class="s">40s</span></span></div>
             <div class="row"><span>Thread &times; 2</span><span><span class="g">1g</span> <span class="s">20s</span></span></div>
             <div class="row"><span>Reagent &times; 1</span><span><span class="s">45s</span></span></div>
             <div class="row sep"><span>Sells for</span><span><span class="g">18g</span></span></div>
-            <div class="row"><span>AH cut (5%)</span><span>&minus;<span class="s">90s</span></span></div>
-            <div class="row total"><span>Net profit</span><span class="net" data-net>+<span class="g">7g</span> <span class="s">5s</span></span></div>
+            <div class="row"><span>Auction House costs</span><span>&minus;<span class="s">90s</span></span></div>
+            <div class="row total"><span>Net profit</span><span class="net" data-net>+<span class="g">6g</span> <span class="s">65s</span></span></div>
             <div class="ex">Illustrative example</div>
           </div>
         </article>
@@ -372,11 +366,11 @@
 
         <article class="card span3 reveal">
           <span class="tag">Briefing</span>
-          <h3>A written briefing after every scan</h3>
-          <p>Built by fixed rules, so it always works. Run Ollama or llama.cpp locally and an AI can turn it into a flowing summary in the style you pick (Coach, Quick flip, Crafter or Cautious), weighing your own notes against the numbers. You watch it being written and can stop it at any time, and a burst of scans gives one briefing, not a pile of them. An AI summary is checked against your data before it is shown. It all stays on your machine. On any item page, the optional <strong>Why is it moving?</strong> lets your AI look up recent news, patches and community talk and explain the price move, with numbered sources you can open. It is off until you turn it on, and your prices never leave your PC.</p>
+          <h3>Get a written market briefing</h3>
+          <p>The built-in briefing is available without AI. Optionally, use Ollama or llama.cpp for AI summaries and the trade advisor. Turn on <strong>Why is it moving?</strong> to add recent context and links to sources on item pages, in briefings and in the trade advisor. Choose a search provider, language and rate-limit settings in Settings. If you use a remote AI server, it receives the market information needed for your summary; see the privacy section below.</p>
           <div class="demo">
-            <div class="type-label"><i></i>Local briefing</div>
-            <div class="type" id="typer" data-text="Today looks good for cloth. Three items are well below their fair price with plenty of supply, so they are worth buying now. Your best craft still pays after the Auction House cut. Two flasks are Thin, so I would watch them rather than buy."></div>
+            <div class="type-label"><i></i>Market briefing</div>
+              <div class="type" id="typer" data-text="Several market changes may be worth a closer look. Review current listings and recent history before trading. Some items may need extra care. Check material prices and available information before crafting."></div>
           </div>
         </article>
 
@@ -388,12 +382,12 @@
             <span class="g">12<small>g</small></span><span class="s">34<small>s</small></span><span class="c">56<small>c</small></span>
           </div>
           <ul class="mini">
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Watchlist</b> built from your own market history</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>My items</b> across every character, with market signals</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Vendor flips</b> both ways, with stock and age flagged</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>AH arbitrage</b> between faction and neutral Auction Houses</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Watchlist</b> to follow the items you choose</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>My items</b> across your characters, with market signals</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Vendor flips</b> to compare vendor and Auction House prices</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>AH arbitrage</b> to compare supported Auction House markets</span></li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Saved views</b> for your favourite filters</span></li>
-            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>CSV export</b> of the whole market table</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>CSV export</b> of the market list</span></li>
             <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Tray icon</b> to open, restart or quit</span></li>
           </ul>
         </article>
@@ -412,13 +406,13 @@
         <article class="card span6 reveal">
           <span class="tag">Supporters</span>
           <h3>A few extras for supporters</h3>
-          <p>The whole app is free. Supporters can sign in once on the Supporter page to unlock the Trade advisor, the Profit ledger with goals, Best days (a weekday heat map of the cheapest and dearest days), the Signal scorecard, a read-only Remote dashboard for phones, tablets and PCs on your home network. Signing in is optional and only confirms that you are a supporter.</p>
+          <p>The whole app is free. Supporters can sign in once on the Supporter page to unlock the Trade advisor, Profit ledger, Best days, Signal scorecard and a read-only Remote dashboard for phones, tablets and PCs on your home network. Signing in is optional and only confirms supporter access.</p>
         </article>
 
         <article class="card span6 reveal">
           <span class="tag">Setup</span>
           <h3>Guided setup, built-in Help</h3>
-          <p style="max-width:52rem">The first run finds your WoW account, helps you install the two small helper addons (one scans the market, one saves item names, categories, vendor prices and recipes) and tells you exactly what is missing, in plain language. A full built-in guide explains every page, every signal and the in-game commands. No console window, no command line: it opens in your browser like a normal Windows app.</p>
+          <p style="max-width:52rem">Guided setup helps you choose your WoW account, install the helper addons and resolve setup issues. Built-in Help explains the app's pages and available controls. The app opens in your browser like a normal Windows app.</p>
         </article>
       </div>
     </div>
@@ -434,19 +428,19 @@
       </div>
       <div class="show reveal" id="tour2">
         <div class="tabs" role="tablist" aria-label="Supporter pages" aria-orientation="vertical">
-          <button class="tab" role="tab" id="s0" aria-controls="viewer2" aria-selected="true"><strong>Best days</strong><p>A weekday heat map of when each item is cheapest and dearest, with your watchlist on top, so you buy and list on the right day.</p></button>
-          <button class="tab" role="tab" id="s1" aria-controls="viewer2" aria-selected="false" tabindex="-1"><strong>Profit ledger</strong><p>What you really sold and bought: a monthly goal with a pace line, a bar for every week and the true profit per item.</p></button>
-          <button class="tab" role="tab" id="s2" aria-controls="viewer2" aria-selected="false" tabindex="-1"><strong>Trade advisor</strong><p>A plan for today built from what you hold: what to sell now, what to buy and which crafts still pay after the cut.</p></button>
-          <button class="tab" role="tab" id="s3" aria-controls="viewer2" aria-selected="false" tabindex="-1"><strong>Signal scorecard</strong><p>An honest report card. See how past BUY signals really played out, with the win rate and the average gain.</p></button>
+          <button class="tab" role="tab" id="s0" aria-controls="viewer2" aria-selected="true"><strong>Best days</strong><p>Review market patterns over time for items and your watchlist.</p></button>
+          <button class="tab" role="tab" id="s1" aria-controls="viewer2" aria-selected="false" tabindex="-1"><strong>Profit ledger</strong><p>Track recorded purchases and sales and keep an eye on a goal.</p></button>
+          <button class="tab" role="tab" id="s2" aria-controls="viewer2" aria-selected="false" tabindex="-1"><strong>Trade advisor</strong><p>Review suggestions based on your holdings and current market information.</p></button>
+          <button class="tab" role="tab" id="s3" aria-controls="viewer2" aria-selected="false" tabindex="-1"><strong>Signal scorecard</strong><p>Review how previous BUY signals performed based on your history.</p></button>
         </div>
         <div class="viewer" id="viewer2" role="tabpanel" aria-live="polite">
           <div class="device">
-            <div class="bar" aria-hidden="true"><i></i><i></i><i></i><em>localhost:5186</em></div>
+            <div class="bar" aria-hidden="true"><i></i><i></i><i></i><em>WoW AH Watcher</em></div>
             <div class="shots">
               <img class="on" src="assets/site/bestdays-1600.webp" srcset="assets/site/bestdays-800.webp 800w, assets/site/bestdays-1600.webp 1600w" sizes="(max-width: 1000px) 100vw, 760px" width="1600" height="1000" alt="Best days page with a weekday heat map of the cheapest and dearest days for each item" loading="lazy">
-              <img src="assets/site/ledger-1600.webp" srcset="assets/site/ledger-800.webp 800w, assets/site/ledger-1600.webp 1600w" sizes="(max-width: 1000px) 100vw, 760px" width="1600" height="1000" alt="Profit ledger with a monthly goal, week by week results and profit per item" loading="lazy">
-              <img src="assets/site/advisor-1600.webp" srcset="assets/site/advisor-800.webp 800w, assets/site/advisor-1600.webp 1600w" sizes="(max-width: 1000px) 100vw, 760px" width="1600" height="1000" alt="Trade advisor with items to sell now, items to buy and profitable crafts" loading="lazy">
-              <img src="assets/site/scorecard-1600.webp" srcset="assets/site/scorecard-800.webp 800w, assets/site/scorecard-1600.webp 1600w" sizes="(max-width: 1000px) 100vw, 760px" width="1600" height="1000" alt="Signal scorecard showing how past BUY signals played out" loading="lazy">
+              <img src="assets/site/ledger-1600.webp" srcset="assets/site/ledger-800.webp 800w, assets/site/ledger-1600.webp 1600w" sizes="(max-width: 1000px) 100vw, 760px" width="1600" height="1000" alt="Profit ledger with recorded activity and a goal" loading="lazy">
+              <img src="assets/site/advisor-1600.webp" srcset="assets/site/advisor-800.webp 800w, assets/site/advisor-1600.webp 1600w" sizes="(max-width: 1000px) 100vw, 760px" width="1600" height="1000" alt="Trade advisor with suggestions based on holdings and market information" loading="lazy">
+              <img src="assets/site/scorecard-1600.webp" srcset="assets/site/scorecard-800.webp 800w, assets/site/scorecard-1600.webp 1600w" sizes="(max-width: 1000px) 100vw, 760px" width="1600" height="1000" alt="Signal scorecard reviewing past BUY signals" loading="lazy">
             </div>
           </div>
           <div class="cap">
@@ -485,14 +479,14 @@
         <div>
           <div class="lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="10.5" width="15" height="10" rx="3"/><path d="M8 10.5V8a4 4 0 118 0v2.5"/><path d="M12 14.5v2.5"/></svg></div>
           <span class="eyebrow">Privacy first</span>
-          <h2 class="h2" id="priv-title">Your data never leaves your PC.</h2>
-          <p class="lead">Your market history, your characters and your recipes stay on your PC, and nobody else ever sees them.</p>
+          <h2 class="h2" id="priv-title">Your game data stays on your PC by default.</h2>
+          <p class="lead">Optional AI and web research send information to the services you choose. You stay in control of which optional features are enabled.</p>
         </div>
         <div class="grid3">
-          <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><b>No accounts, no telemetry</b><span>No sign-up, no analytics and no third-party scripts.</span></div></div>
-          <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><b>Your data stays put</b><span>The app downloads public market prices and the newest release number (both can be switched off), and otherwise talks only to your own local Ollama, a Discord webhook you add and the optional supporter sign-in.</span></div></div>
-          <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><b>Stream-safe by default</b><span>Your WoW account name is hidden in the sidebar, so screenshots do not leak it.</span></div></div>
-          <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><b>Never touches the game</b><span>The app only reads files your addons saved. Nothing is bought, sold or posted for you.</span></div></div>
+          <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><b>No account required, no telemetry</b><span>No sign-up is needed to use the app, and it does not use telemetry or analytics.</span></div></div>
+          <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><b>Optional sharing is explained</b><span>AI summaries send briefing information to your chosen AI server. Web research sends item-related terms to your chosen search provider. A remote AI server operator may be able to see the information it receives.</span></div></div>
+          <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><b>Streamer mode</b><span>Blur personal details before sharing your screen, and choose whether your items remain visible.</span></div></div>
+          <div class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><b>Does not automate the game</b><span>The helper addons provide market information and item details; nothing is bought, sold or posted for you.</span></div></div>
         </div>
       </div>
     </div>
@@ -509,15 +503,15 @@
       <div class="req">
         <article class="card reveal"><h3>Windows 10 or 11</h3><p>64-bit. No administrator rights needed.</p></article>
         <article class="card reveal" style="--d:.08s"><h3>World of Warcraft</h3><p>Installed, and logged in at least once. The guided setup adds the two small helper addons.</p></article>
-        <article class="card reveal" style="--d:.16s"><h3><a href="https://ollama.com" rel="noopener">Ollama</a> or <a href="https://github.com/ggml-org/llama.cpp" rel="noopener">llama.cpp</a><span class="opt">optional</span></h3><p>Only for the AI-written briefing and the item explanations. Everything else works without it.</p></article>
+        <article class="card reveal" style="--d:.16s"><h3><a href="https://ollama.com" rel="noopener">Ollama</a> or <a href="https://github.com/ggml-org/llama.cpp" rel="noopener">llama.cpp</a><span class="opt">optional</span></h3><p>For AI summaries and research. The rest of the app works without them.</p></article>
         <article class="card reveal" style="--d:.24s"><h3>Auctionator<span class="opt">optional</span></h3><p>Not needed. Prices it saved earlier can be imported.</p></article>
       </div>
       <div class="steps" style="margin-top:20px">
         <article class="step reveal"><div class="n">1</div><h3>Download &amp; install</h3><p>Run <code>WoWAHWatcher-Setup-&lt;version&gt;.exe</code>. Prefer no installer? Unzip the <code>.zip</code> anywhere and run <code>WoWAHWatcher.exe</code>.</p></article>
         <article class="step reveal" style="--d:.12s"><div class="n">2</div><h3>Follow the setup</h3><p>The dashboard opens in your browser by itself. Click <b>Set up your WoW account</b> and the guided setup does the rest.</p></article>
-        <article class="step reveal" style="--d:.24s"><div class="n">3</div><h3>Scan in game</h3><p>Open the Auction House and press Scan, open your professions once, then log out or <code>/reload</code>. The app fills in within seconds.</p></article>
-      </div>
-      <p class="center reveal" style="margin-top:28px;color:var(--dim);font-size:.92rem;max-width:44rem;margin-inline:auto">Windows SmartScreen: this early build is not code-signed yet, so Windows may say &ldquo;Windows protected your PC&rdquo;. Click <b>More info</b>, then <b>Run anyway</b>. Every download ships with a <code>.sha256</code> file so you can check it is untouched.</p>
+          <article class="step reveal" style="--d:.24s"><div class="n">3</div><h3>Scan in game</h3><p>Open the Auction House and press Scan, open your professions once, then log out or <code>/reload</code>. The app then shows the available information.</p></article>
+        </div>
+        <p class="center reveal" style="margin-top:28px;color:var(--dim);font-size:.92rem;max-width:44rem;margin-inline:auto">Windows may display a SmartScreen warning. Only continue if you downloaded the app from the official website or its linked release page and trust the file.</p>
     </div>
   </section>
 
@@ -533,20 +527,20 @@
                 <details class="reveal"><summary>What is the free market feed?</summary><div class="ans">The free market feed gives the app current Auction House prices and up to 30 days of hourly price history for Europe, the Americas, Korea and Taiwan, so signals and charts work before you have scanned anything. Pick any market of your game version on the Game version and market page. Your own scan takes over whenever it is newer, and you can switch the feed off in Settings.</div></details>
                 <details class="reveal"><summary>Which regions and game versions does the free feed cover?</summary><div class="ans">European, American, Korean and Taiwanese markets. You can pick any market of the game version you are using, and WoW: Forever is shown per faction plus Blackwater. Classic Era, Burning Crusade Classic Anniversary, Hardcore, Season of Discovery and mainland China are not covered, so those keep using your own scans.</div></details>
         <details class="reveal"><summary>Do I need Auctionator?</summary><div class="ans">No. WoW AH Watcher has its own scanner, and the guided setup installs the two small helper addons for you. If you already have prices saved by Auctionator, you can bring them in once from the Game version and market page.</div></details>
-        <details class="reveal"><summary>How does scanning work?</summary><div class="ans">The helper addon adds a Scan button to the Auction House window. Press it to gather the whole market, or leave automatic scanning on and it scans when you open the Auction House, at most once every five minutes (right-click the button to turn that off or on). The Scan button is built for the modern Auction House window (WoW: Forever and Retail). On the older Classic versions you can import prices saved by Auctionator.</div></details>
-        <details class="reveal"><summary>What is the Depth scan?</summary><div class="ans">The cheapest listing hides how fast the price climbs. The Depth scan button looks at the price levels behind it. After a market scan it carries on by itself at the level you chose (right-click the button for Off, Low, Medium or High); automatic depth runs wait five minutes between new starts. Left-click it for a full depth scan of the whole market: it warns you first, shows progress and time left, and can be stopped and continued later. Shift-click starts the scan of your chosen level right away, and Ctrl-click starts the full scan over from the beginning.</div></details>
-        <details class="reveal"><summary>Where are price levels used?</summary><div class="ans">On the item page, which shows what buying 1, 5, 20 or 100 costs. In the shopping list, which prices the materials for the whole list together. And on AH arbitrage, which shows the average price of a small batch when it is higher than the cheapest listing. Price levels that are old or do not agree with the scan are left out, and the item page says so.</div></details>
-        <details class="reveal"><summary>Does it send my data anywhere?</summary><div class="ans">No. Your market history, characters and recipes stay on your PC, and there are no accounts, no telemetry and no third-party scripts. The app only talks to your own local AI server (Ollama or llama.cpp), to a Discord webhook if you add one, to GitHub to ask for the newest release number, and to the free market feed to download public market prices (you can turn both of those off in Settings). If you switch on the optional web research, it sends short searches made of an item's name and game words to the search you choose (DuckDuckGo, Warcraft Wiki and Wowhead news, or your own SearXNG server), and nothing else. If you choose to sign in as a supporter, it also contacts the project's supporter sign-in, only to confirm that you are a supporter. Nothing about you or your data is sent.</div></details>
-        <details class="reveal"><summary>Does it modify or automate World of Warcraft?</summary><div class="ans">No. The app never touches the game. The helper addons ask the Auction House for prices the way you would by searching, and only when you press a button or open the Auction House. The app reads the files they save after you log out or type <code>/reload</code>. Nothing is bought, sold or posted for you.</div></details>
-        <details class="reveal"><summary>Do I need Ollama, llama.cpp or an AI model?</summary><div class="ans">No. The AI is optional. Without it you still get a clear written briefing built from fixed rules. With Ollama or llama.cpp running, a local AI can rewrite the briefing as a flowing summary on your own machine.</div></details>
-        <details class="reveal"><summary>How is crafting profit calculated?</summary><div class="ans">Each material is priced at the cheaper of its Auction House price and its vendor price, but a vendor price only counts when the vendor has unlimited stock. Reputation discounts are already in the vendor price. The 5% Auction House cut is taken off the sale price, and you see the net profit and margin. Materials you can only get from a vendor are labelled, and crafts your characters cannot make are flagged. If a price is missing, the craft shows &ldquo;price unknown&rdquo; instead of inventing a total.</div></details>
-        <details class="reveal"><summary>What are vendor flips?</summary><div class="ans">Items that are worth more somewhere else than where they are sold: ones you can buy on the Auction House for less than a vendor pays, and ones a vendor sells for less than they fetch on the Auction House after the 5% cut. Every price comes from your own scan or your own game. The page says when a vendor's stock is not confirmed and leaves out old prices.</div></details>
+        <details class="reveal"><summary>How does scanning work?</summary><div class="ans">Use the Scan button on supported Auction House windows to update market information. Automatic scanning can also be turned on or off. For other game versions, you can import Auctionator prices when available.</div></details>
+        <details class="reveal"><summary>What is the Depth scan?</summary><div class="ans">Depth scan adds information that can help you judge the cost of a larger purchase. See the in-app Help for the available controls.</div></details>
+        <details class="reveal"><summary>Where is depth information used?</summary><div class="ans">Where available, item pages, the shopping list and AH arbitrage pages use additional price information to help you compare purchases.</div></details>
+        <details class="reveal"><summary>Does it send my data anywhere?</summary><div class="ans">Your game data stays on this PC by default. Optional AI summaries send briefing information, including item names, prices and your watchlist, to the AI server you configure. If that server is remote, its operator may be able to see the information. Optional web research sends terms related to an item and game version to the search provider you choose, but not your prices or character details. Discord receives alerts only if you configure a webhook; supporter sign-in is optional. The market feed and update checks download public information. Online services may see your internet address. See the app's Privacy page for details.</div></details>
+        <details class="reveal"><summary>Does it modify or automate World of Warcraft?</summary><div class="ans">No. The app does not interact with the game directly. Its helper addons provide market information and item details while you play; they never buy, sell or post items for you.</div></details>
+        <details class="reveal"><summary>Do I need Ollama, llama.cpp or an AI model?</summary><div class="ans">No. AI is optional. Ollama and llama.cpp are supported for AI summaries and research, and the built-in briefing remains available without them.</div></details>
+        <details class="reveal"><summary>What does the Crafting page show?</summary><div class="ans">The Crafting page shows recipes your characters know, available material prices and estimated results. Vendor availability and missing prices are clearly marked.</div></details>
+        <details class="reveal"><summary>What are vendor flips?</summary><div class="ans">Vendor flips help compare Auction House and vendor prices. The page marks uncertain availability and old information; check current listings before trading.</div></details>
         <details class="reveal"><summary>Which World of Warcraft versions work?</summary><div class="ans">The app looks for the retail, classic and forever game folders. If your install is somewhere unusual, you can choose the WoW folder yourself in Settings.</div></details>
         <details class="reveal"><summary>Does it run on Mac or Linux?</summary><div class="ans">Not at the moment. WoW AH Watcher is a Windows 10 and Windows 11 (64-bit) app.</div></details>
-        <details class="reveal"><summary>Windows says &ldquo;Windows protected your PC&rdquo;. Is that normal?</summary><div class="ans">Yes. The first builds are not code-signed yet, so Windows SmartScreen may warn you. Click <b>More info</b>, then <b>Run anyway</b>. Every download ships with a <code>.sha256</code> file so you can verify it is untouched.</div></details>
-        <details class="reveal"><summary>Why is a cheap-looking item not marked BUY?</summary><div class="ans">A BUY needs a price well below what the item usually sells for, a profit after the 5% Auction House cut, enough history and enough supply. Items that are Thin, Old price, Volatile or Falling are never marked BUY, even when they look cheap. The item page gives the reason.</div></details>
-        <details class="reveal"><summary>Can the AI make up numbers?</summary><div class="ans">Every figure in an AI summary is compared with the data the app calculated. What the AI wrote is always shown; if a price or item does not match, the page lists it as a warning so you can check it yourself.</div></details>
-        <details class="reveal"><summary>How up to date are the prices?</summary><div class="ans">The top bar shows when your own addon scan and the online feed were last updated, and the app uses whichever is newer. Data is labelled fresh, aging, stale or very old, and old prices are never presented as a deal. The feed is refreshed about every hour, and when you scan in game the app updates within seconds.</div></details>
+        <details class="reveal"><summary>Windows says &ldquo;Windows protected your PC&rdquo;. Is that normal?</summary><div class="ans">Windows may show a SmartScreen warning. If you downloaded the app from the official website or its linked release page and trust it, click <b>More info</b>, then <b>Run anyway</b>. Do not continue with files from other sources.</div></details>
+        <details class="reveal"><summary>Why is an item not marked BUY?</summary><div class="ans">Market signals reflect the available price information. Tags such as Thin, Old price, Volatile or Falling can mean a price needs extra care. Open the item page for its explanation and check the live Auction House before trading.</div></details>
+        <details class="reveal"><summary>Can the AI make up numbers?</summary><div class="ans">AI-generated information can be mistaken. Treat it as guidance, review the app's market information and check current Auction House listings before acting.</div></details>
+        <details class="reveal"><summary>How up to date are the prices?</summary><div class="ans">The top bar shows when your own addon scan and the online feed were last updated, and the app uses whichever is newer. Data is labelled fresh, aging, stale or very old, and old prices are never presented as a deal. The feed updates regularly, and a new scan refreshes your market information.</div></details>
       </div>
     </div>
   </section>
@@ -555,7 +549,7 @@
   <section class="section" id="download" aria-labelledby="dl-title" style="padding-top:0">
     <div class="wrap">
       <div class="cta-card reveal">
-        <h2 class="h2" id="dl-title">Stop guessing. <span class="grad">Start winning the AH.</span></h2>
+        <h2 class="h2" id="dl-title">Plan your next move. <span class="grad">Trade with confidence.</span></h2>
         <p class="lead">Free for personal use. Download it, scan once, and see what your own data has been trying to tell you.</p>
         <div class="cta-row">
           <a class="btn btn-gold btn-lg" data-dl="setup" href="https://github.com/nanidev/wowahwatcher/releases/latest">
